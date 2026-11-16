@@ -1,0 +1,138 @@
+[
+ {
+  "d": "2026-11-02",
+  "t": "EC2 Amazon Machine Images can now be scanned for vulnerabilities through Amazon Inspector",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-amis-scanned-through-inspector/",
+  "p": "threat",
+  "s": "Amazon Inspector",
+  "x": "Amazon Inspector scans EC2 AMIs for vulnerabilities without launching instances, continuously or on demand, and Allowed AMIs with declarative policies can block AMIs that miss your criteria."
+ },
+ {
+  "d": "2026-11-02",
+  "t": "Amazon Aurora MySQL 3.14 (compatible with MySQL 8.0.46) is generally available",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-mysql-314-available/",
+  "p": "data",
+  "s": "Amazon Aurora",
+  "x": "Aurora MySQL 3.14 (MySQL 8.0.46) adds post-quantum TLS key exchange for data in transit."
+ },
+ {
+  "d": "2026-11-02",
+  "t": "Amazon Aurora MySQL 8.4.10 is now generally available",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-mysql-8410-available/",
+  "p": "threat",
+  "s": "Amazon Aurora",
+  "x": "Aurora MySQL 8.4.10 includes fixes for CVEs in prior MySQL versions, and AWS recommends upgrading to the newer minor versions."
+ },
+ {
+  "d": "2026-11-02",
+  "t": "Amazon Quick on desktop now uses your organization's existing Amazon Quick sign-in",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-quick-desktop-organization-sign-in/",
+  "p": "identity",
+  "s": "Amazon Quick",
+  "x": "The Quick desktop app signs users in with the organization's existing Quick sign-in, including IAM Identity Center and IAM federation, without a separate OIDC app registration."
+ },
+ {
+  "d": "2026-11-03",
+  "t": "AWS Config now supports 10 new resource types",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-config-new-resource-types",
+  "p": "posture",
+  "s": "AWS Config",
+  "x": "AWS Config records 10 more resource types, including ElastiCache clusters and replication groups and QuickSight agents, also available in Config rules and aggregators."
+ },
+ {
+  "d": "2026-11-03",
+  "t": "Amazon CloudWatch now supports API keys for OpenTelemetry traces",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-api-keys-opentelemetry/",
+  "p": "identity",
+  "s": "Amazon CloudWatch",
+  "x": "CloudWatch accepts bearer-token API keys for OpenTelemetry traces from workloads that cannot sign with SigV4. SigV4 remains the recommended method."
+ },
+ {
+  "d": "2026-11-04",
+  "t": "AWS Sign-In now supports OAuth 2.0 Token Exchange",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-signin-token-exchange/",
+  "p": "identity",
+  "s": "AWS Sign-In",
+  "x": "AWS Sign-In exchanges third-party OIDC tokens for short-lived, service-scoped AWS OAuth access tokens (RFC 8693), so third-party apps reach supported AWS services without shared AWS credentials."
+ },
+ {
+  "d": "2026-11-04",
+  "t": "AWS DataSync Enhanced mode supports OpenID Connect (OIDC) for Google Cloud and Microsoft Azure",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/datasync-enhanced-oidc-google-azure/",
+  "p": "identity",
+  "s": "AWS DataSync",
+  "x": "DataSync Enhanced mode authenticates to Google Cloud Storage and Azure Blob Storage with an IAM role and short-lived OIDC credentials, without HMAC keys or SAS tokens."
+ },
+ {
+  "d": "2026-11-05",
+  "t": "IAM Roles Anywhere now supports automatic certificate revocation checking",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-roles-anywhere-cdp/",
+  "p": "identity",
+  "s": "IAM Roles Anywhere",
+  "x": "IAM Roles Anywhere reads CRL distribution points in certificates, refreshes the CRLs and denies credential requests that use revoked certificates, at no additional cost."
+ },
+ {
+  "d": "2026-11-05",
+  "t": "Amazon Cognito announces 99.99% Service Level Agreement for the Plus feature plan",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cognito-sla-update/",
+  "p": "identity",
+  "s": "Amazon Cognito",
+  "x": "From November 1, 2026, user pools on the Plus plan get a 99.99% monthly uptime commitment, up from 99.9%. Essentials and Lite stay at 99.9%."
+ },
+ {
+  "d": "2026-11-05",
+  "t": "Amazon RDS for Oracle now supports Kerberos authentication with self-managed Active Directory",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/rds-oracle-kerberos-self-managed-ad/",
+  "p": "identity",
+  "s": "Amazon RDS for Oracle",
+  "x": "RDS for Oracle instances join a self-managed Active Directory directly for Kerberos authentication, without AWS Managed Microsoft AD or a trust relationship."
+ },
+ {
+  "d": "2026-11-05",
+  "t": "AWS Security Hub Network Scanning now available in AWS GovCloud (US)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-network-scanning-govcloud/",
+  "p": "network",
+  "s": "AWS Security Hub",
+  "x": "Network Scanning probes resources from the internet to confirm reachable ports and services, and is now available in AWS GovCloud (US)."
+ },
+ {
+  "d": "2026-11-05",
+  "t": "Amazon EC2 now publishes ImdsV1Enabled CloudWatch metric",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/ec2-imdsv1enabled-cloudwatch-metric/",
+  "p": "posture",
+  "s": "Amazon EC2",
+  "x": "A CloudWatch metric shows which EC2 instances still allow IMDSv1, so teams can alarm on gaps in the IMDSv2 migration across accounts and Regions, at no additional cost."
+ },
+ {
+  "d": "2026-11-05",
+  "t": "Amazon SageMaker AI Studio Now Supports IAM Identity Center Multi-Region Replication",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-sagemaker-ai-studio-iam/",
+  "p": "identity",
+  "s": "Amazon SageMaker AI",
+  "x": "SageMaker AI Studio domains can use a replicated IAM Identity Center instance in another Region, including South America (São Paulo), to meet data residency requirements."
+ },
+ {
+  "d": "2026-11-06",
+  "t": "AWS Security Hub now provides an SBOM inventory for your compute resources",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-sbom-inventory/",
+  "p": "posture",
+  "s": "AWS Security Hub",
+  "x": "Security Hub builds an organization-wide SBOM inventory from the SBOMs Inspector generates for EC2, ECR images and Lambda, included with Security Hub Essentials at no additional cost."
+ },
+ {
+  "d": "2026-11-06",
+  "t": "AWS Glue Data Catalog now supports catalog-vended credentials with Apache Iceberg REST catalog federation",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/glue-catalog-vended-credentials-iceberg/",
+  "p": "data",
+  "s": "AWS Glue Data Catalog",
+  "x": "Glue Data Catalog reads external Iceberg tables with temporary credentials scoped to the S3 prefix and vended by the external catalog, with Lake Formation enforcing row and column access."
+ },
+ {
+  "d": "2026-11-06",
+  "t": "Agent Registry is now generally available in AWS GovCloud (US-West) Region",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-agent-registry-govcloud-us-west/",
+  "p": "ai",
+  "s": "AWS Agent Registry",
+  "x": "Agent Registry, through Bedrock AgentCore, gives a governed catalog of MCP servers, tools and agents with approval workflows and CloudTrail audit logs in AWS GovCloud (US-West)."
+ }
+]
