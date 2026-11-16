@@ -1,0 +1,146 @@
+[
+ {
+  "d": "2026-11-13",
+  "t": "Amazon Bedrock AgentCore Identity now supports OAuth 2.0 discovery URLs",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/",
+  "p": "ai",
+  "s": "agentcore",
+  "x": "Amazon Bedrock AgentCore Identity now supports OAuth 2.0 authorization server discovery URLs for both inbound JWT authorization and outbound OAuth credential providers. This update enables developers..."
+ },
+ {
+  "d": "2026-11-13",
+  "t": "AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/",
+  "p": "posture",
+  "s": "securityhub",
+  "x": "AWS Security Hub CSPM now supports AWS Organizations declarative policies. You can use them to enable Security Hub CSPM across all accounts and Regions in your organization and to define which..."
+ },
+ {
+  "d": "2026-11-13",
+  "t": "AWS Batch on Amazon EKS adds Linux capabilities, seccomp, and pod-level settings",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-batch-eks-security-context/",
+  "p": "posture",
+  "s": "batch",
+  "x": "AWS Batch now supports additional Kubernetes security context settings in Amazon EKS job definitions, including Linux capabilities, seccomp profiles, and pod-level settings. For EKS clusters that..."
+ },
+ {
+  "d": "2026-11-13",
+  "t": "AWS Secrets Manager now supports cross-account replication",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-manager-cross-account/",
+  "p": "data",
+  "s": "secretsmanager",
+  "x": "AWS Secrets Manager now supports cross-account replication, enabling you to maintain a synchronized copy of a primary secret in a secondary AWS account for cross-account access, backup, and disaster..."
+ },
+ {
+  "d": "2026-11-12",
+  "t": "Amazon Cognito now supports OAuth 2.0 token exchange",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-token-exchange/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "Amazon Cognito now supports OAuth 2.0 token exchange (RFC 8693). Amazon Cognito helps you add sign-up, sign-in, and access control to your web applications, mobile applications, and AI agents. With..."
+ },
+ {
+  "d": "2026-11-12",
+  "t": "AWS Backup adds logically air-gapped vault support for Amazon EBS Snapshots Archive",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-lag-vault-ebs-archive/",
+  "p": "data",
+  "s": "backup",
+  "x": "AWS Backup logically air-gapped vault now supports Amazon EBS Snapshots Archive. Logically air-gapped vaults are a type of AWS Backup vault that allows secure sharing of backups across accounts and..."
+ },
+ {
+  "d": "2026-11-12",
+  "t": "Amazon Route 53 now supports record set protection",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-route-53-record-set-protection/",
+  "p": "network",
+  "s": "route53",
+  "x": "Amazon Route 53 now supports record set protection, which helps DNS administrators prevent accidental changes to critical DNS records in their hosted zones. This feature allows you to protect records..."
+ },
+ {
+  "d": "2026-11-12",
+  "t": "AWS Quick enhances granular governance with the ability to restrict structured data sources",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-structured-data-source-restrictions/",
+  "p": "data",
+  "s": "quick",
+  "x": "Today, AWS Quick is announcing the general availability of structured data connector restrictions through custom permissions. This capability gives administrators granular control over which types of..."
+ },
+ {
+  "d": "2026-11-11",
+  "t": "Amazon Cognito now supports user pool session management",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cognito-session-management/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "Amazon Cognito now supports session management for user pools, giving you visibility into and control over the sessions your users establish when they sign in to your applications. Single sign-on..."
+ },
+ {
+  "d": "2026-11-11",
+  "t": "AWS Network Security Manager now available in AWS European Sovereign Cloud and Additional New Regions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-security-mgr-eu-sovereign-cloud/",
+  "p": "network",
+  "s": "networksecuritymanager",
+  "x": "AWS Network Security Manager is now available in AWS European Sovereign Cloud Region and Thirty-One new Regions Today, AWS announces the general availability of AWS Network Security Manager in the..."
+ },
+ {
+  "d": "2026-11-10",
+  "t": "AWS Network Firewall launches next-generation firewall policy",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-launches-ngfw-policy/",
+  "p": "network",
+  "s": "networkfirewall",
+  "x": "Today, AWS announces next-generation firewall (NGFW) policy for AWS Network Firewall, a new policy model that provides security teams with a simpler policy structure and increased rule capacity. AWS..."
+ },
+ {
+  "d": "2026-11-10",
+  "t": "Amazon S3 Tables now support S3 server access logging",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-server-access-logging/",
+  "p": "data",
+  "s": "s3",
+  "x": "Amazon S3 Tables now support server access logging, providing you detailed records of the requests made to your table buckets. You can now track table operations, namespace management, and data..."
+ },
+ {
+  "d": "2026-11-10",
+  "t": "Amazon DocumentDB (with MongoDB compatibility) now supports post-quantum TLS, wildcard indexes, and $unionWith in version 8.0.3",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-documentdb-8-0-3/",
+  "p": "data",
+  "s": "documentdb",
+  "x": "Amazon DocumentDB (with MongoDB compatibility) 8.0.3 adds hybrid post-quantum key exchange for TLS, wildcard indexes, the $unionWith aggregation stage, and new change stream events. Post-quantum TLS..."
+ },
+ {
+  "d": "2026-11-09",
+  "t": "AWS STS now supports cross-partition federation for AWS identities",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-sts-cross-partition",
+  "p": "identity",
+  "s": "sts",
+  "x": "AWS Security Token Service (AWS STS) now lets your workloads use their AWS Identity and Access Management (IAM) identity in one partition to get temporary credentials for an IAM role in a different..."
+ },
+ {
+  "d": "2026-11-09",
+  "t": "Amazon CloudWatch Logs announces account-level retention policies",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-log-retention/",
+  "p": "posture",
+  "s": "cloudwatch",
+  "x": "Amazon CloudWatch Logs now supports account-level retention policies, so you can use a single policy to set how long log data is kept across all or subset of log groups in an AWS account...."
+ },
+ {
+  "d": "2026-11-09",
+  "t": "Amazon Athena introduces system tables for observability, auditing, and usage analytics",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/athena-system-tables/",
+  "p": "posture",
+  "s": "athena",
+  "x": "Amazon Athena now offers system tables which automatically capture your usage data and make it available for observability, usage analysis, and audit use cases. When you enable system tables, usage..."
+ },
+ {
+  "d": "2026-11-09",
+  "t": "Claude Fable 5.2 is now available on AWS GovCloud (US)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/claude-fable-5-2-aws-govcloud/",
+  "p": "ai",
+  "s": "bedrock",
+  "x": "Claude Fable 5.2 is now available on AWS GovCloud (US) and brings Anthropic's most capable generally available model for technical work to regulated customers. Fable 5.2 sets a new standard on the..."
+ },
+ {
+  "d": "2026-11-09",
+  "t": "Amazon Bedrock now offers Claude Mythos 5.2 to Eligible Customers in AWS GovCloud (US)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/",
+  "p": "ai",
+  "s": "bedrock",
+  "x": "Amazon Bedrock, the platform for building generative AI applications and agents at production scale, now offers Claude Mythos 5.2 to eligible customers in AWS GovCloud (US). Claude Mythos 5.2 is..."
+ }
+]

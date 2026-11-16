@@ -1,0 +1,14 @@
+Links (2/2)
+Data protection
+- https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-manager-cross-account/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-lag-vault-ebs-archive/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-tables-server-access-logging/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-documentdb-8-0-3/
+Governance, audit and AI in regulated environments
+- https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-log-retention/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-route-53-record-set-protection/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/athena-system-tables/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-structured-data-source-restrictions/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/claude-fable-5-2-aws-govcloud/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-claude-mythos-5-2-govcloud/
+Tracker with every week: https://g1c4bumm.github.io/aws-security-tracker/

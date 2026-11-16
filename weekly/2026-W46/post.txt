@@ -1,0 +1,41 @@
+AWS Security Weekly Radar, W46 (9 to 15 November 2026)
+
+The security launches of the week that matter for regulated teams in Latin America, grouped by pillar.
+
+𝗜𝗱𝗲𝗻𝘁𝗶𝘁𝘆 𝗮𝗻𝗱 𝗮𝗰𝗰𝗲𝘀𝘀:
+- Cognito supports OAuth 2.0 token exchange (RFC 8693): a service acting for a user gets a narrower, single-audience token, and an act claim when an actor token is sent (Nov 12).
+- Cognito user pool session management lists and revokes SSO and token sessions (Nov 11).
+- STS lets a workload in one partition get temporary credentials for a role in another, without long-term keys (Nov 9).
+- AgentCore Identity accepts OAuth 2.0 discovery URLs, not only OIDC (Nov 13).
+
+𝗣𝗼𝘀𝘁𝘂𝗿𝗲 𝗮𝗻𝗱 𝘁𝗵𝗿𝗲𝗮𝘁𝘀:
+- Security Hub CSPM supports Organizations declarative policies across accounts and Regions, keeping each account aligned with its policy (Nov 13).
+- Network Firewall adds an NGFW policy with separate firewall and IPS capacity (Nov 10).
+- Network Security Manager is now available in the European Sovereign Cloud and more Regions, including São Paulo and Mexico (Central) (Nov 11).
+- AWS Batch on EKS adds Linux capabilities, seccomp and pod-level settings (Nov 13).
+
+𝗗𝗮𝘁𝗮 𝗽𝗿𝗼𝘁𝗲𝗰𝘁𝗶𝗼𝗻:
+- Secrets Manager supports cross-account replication. The replica is independent and encrypted with a key owned by the replica account (Nov 13).
+- AWS Backup logically air-gapped vaults support EBS Snapshots Archive, with immutable backups locked by default (Nov 12).
+- S3 Tables supports server access logging (Nov 10).
+- DocumentDB 8.0.3 adds hybrid post-quantum (ML-KEM) key exchange for TLS 1.3, when the client supports it (Nov 10).
+
+𝗚𝗼𝘃𝗲𝗿𝗻𝗮𝗻𝗰𝗲 𝗮𝗻𝗱 𝗮𝘂𝗱𝗶𝘁:
+- CloudWatch Logs adds account-level retention policies. When more than one matches, the longest retention applies (Nov 9).
+- Route 53 record set protection blocks changes to a protected record until an authorized user removes the protection (Nov 12).
+- Athena system tables store usage data as Iceberg tables for audit (Nov 9).
+- AWS Quick lets admins restrict which data source types users can create, update or share (Nov 12).
+
+𝗔𝗜 𝗶𝗻 𝗿𝗲𝗴𝘂𝗹𝗮𝘁𝗲𝗱 𝗲𝗻𝘃𝗶𝗿𝗼𝗻𝗺𝗲𝗻𝘁𝘀:
+- Claude Fable 5.2 is available in AWS GovCloud (US). It is a covered model that requires data retention for safety monitoring; eligible customers can use zero data retention for now (Nov 9).
+- Claude Mythos 5.2 is available in AWS GovCloud (US) for allow-listed organizations, via Anthropic's Cyber Verification Program (Nov 9).
+
+𝗠𝘆 𝘀𝘂𝗴𝗴𝗲𝘀𝘁𝗲𝗱 𝗳𝗶𝗿𝘀𝘁 𝘀𝘁𝗲𝗽𝘀:
+1. Map where your Cognito and AgentCore flows issue tokens, and review session lifetimes.
+2. Compare your Security Hub CSPM central configuration with declarative policies, and plan the migration.
+3. Set account-level CloudWatch Logs retention where your audit logs live.
+
+Links are in the first comments. Which of these would change your next architecture review?
+
+Views are my own.
+#AWS #CloudSecurity #AWSSecurity #Identity #Governance

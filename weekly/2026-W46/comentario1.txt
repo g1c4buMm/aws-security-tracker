@@ -1,0 +1,11 @@
+Links (1/2)
+Identity and access
+- https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-token-exchange/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cognito-session-management/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/aws-sts-cross-partition
+- https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-oauth2-discovery/
+Posture and threats
+- https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-launches-ngfw-policy/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/network-security-mgr-eu-sovereign-cloud/
+- https://aws.amazon.com/about-aws/whats-new/2026/11/aws-batch-eks-security-context/
