@@ -1,0 +1,87 @@
+{
+ "w": 46,
+ "lang": "pt",
+ "headline": "Semana de identidade e governança: o Cognito ganha troca de tokens e gestão de sessões, o Security Hub CSPM passa a usar políticas declarativas do Organizations e o Secrets Manager replica segredos entre contas. O Network Security Manager chega a São Paulo.",
+ "items": [
+  {
+   "d": "2026-11-13",
+   "t": "AWS Security Hub CSPM now supports centralized configuration with AWS Organizations declarative policies",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-cspm-org-policies/",
+   "p": "posture",
+   "s": "AWS Security Hub",
+   "priority": "high",
+   "why": "O Security Hub CSPM passa a aceitar políticas declarativas do AWS Organizations para ativar o serviço e definir padrões e controles em todas as contas e Regiões. Cada conta fica alinhada à política anexada, e contas novas já nascem com a configuração base.",
+   "action": "Use o processo de migração do console para converter as políticas de configuração central em políticas declarativas, começando por uma OU de homologação."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "Amazon Cognito now supports OAuth 2.0 token exchange",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-token-exchange/",
+   "p": "identity",
+   "s": "Amazon Cognito",
+   "priority": "high",
+   "why": "O Cognito passa a suportar a troca de tokens OAuth 2.0 (RFC 8693). Um serviço ou agente de IA que age em nome do usuário recebe um token de escopo menor, para um único público e sem refresh token. Com actor token, a claim act identifica o intermediário.",
+   "action": "Mapeie os serviços e servidores MCP que repassam o token original do usuário e teste a troca de tokens em um deles. O recurso exige o plano Essentials ou Plus."
+  },
+  {
+   "d": "2026-11-13",
+   "t": "AWS Secrets Manager now supports cross-account replication",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-manager-cross-account/",
+   "p": "data",
+   "s": "AWS Secrets Manager",
+   "priority": "high",
+   "why": "O Secrets Manager replica um segredo para outra conta. A réplica é um recurso independente, criptografado com chave KMS da conta de destino, e acompanha cada rotação, sem chave KMS compartilhada nem política de segredo entre contas.",
+   "action": "Replique os segredos críticos para a conta de recuperação isolada e teste a promoção da réplica a segredo independente."
+  },
+  {
+   "d": "2026-11-11",
+   "t": "Amazon Cognito now supports user pool session management",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cognito-session-management/",
+   "p": "identity",
+   "s": "Amazon Cognito",
+   "priority": "medium",
+   "why": "Dá para listar e revogar as sessões SSO e de token de um usuário em todos os dispositivos e app clients, definir por app client o tempo de reuso da sessão SSO (antes fixo em uma hora) e limitar quantas sessões de token cada usuário mantém ativas.",
+   "action": "Defina o tempo de reuso da sessão SSO e o limite de sessões para os app clients de maior risco, e inclua a revogação de sessões no processo de desligamento."
+  },
+  {
+   "d": "2026-11-11",
+   "t": "AWS Network Security Manager now available in AWS European Sovereign Cloud and Additional New Regions",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-security-mgr-eu-sovereign-cloud/",
+   "p": "network",
+   "s": "AWS Network Security Manager",
+   "priority": "medium",
+   "why": "O Network Security Manager chega ao AWS European Sovereign Cloud e a mais Regiões, incluindo South America (São Paulo) e Mexico (Central). Ele automatiza regras do AWS WAF e proteções do AWS Shield Advanced em recursos expostos à internet e detecta drift de configuração.",
+   "action": "Avalie o serviço em São Paulo para centralizar as regras de WAF dos Application Load Balancers expostos à internet."
+  },
+  {
+   "d": "2026-11-09",
+   "t": "Amazon CloudWatch Logs announces account-level retention policies",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudwatch-log-retention/",
+   "p": "posture",
+   "s": "Amazon CloudWatch Logs",
+   "priority": "medium",
+   "why": "Uma política define a retenção de todos os log groups da conta ou dos que começam com um prefixo, com opção de aplicar aos existentes. Quando mais de uma política se aplica, vale a maior retenção. Sem custo adicional.",
+   "action": "Crie uma política base para a conta e uma política mais longa para o prefixo dos log groups de segurança."
+  },
+  {
+   "d": "2026-11-12",
+   "t": "Amazon Route 53 now supports record set protection",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-route-53-record-set-protection/",
+   "p": "network",
+   "s": "Amazon Route 53",
+   "priority": "medium",
+   "why": "A proteção bloqueia mudanças em registros críticos, como apex da zona, MX e endpoints de produção, até que um usuário autorizado a remova. Antes era preciso escrever condições nas políticas IAM de cada usuário e role.",
+   "action": "Proteja os registros de apex e MX das zonas de produção e restrinja a permissão DeleteResourceRecordSetProtections a um grupo pequeno."
+  },
+  {
+   "d": "2026-11-10",
+   "t": "AWS Network Firewall launches next-generation firewall policy",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-launches-ngfw-policy/",
+   "p": "network",
+   "s": "AWS Network Firewall",
+   "priority": "medium",
+   "why": "O novo modelo de política separa regras de firewall e de IPS em camadas, cada uma com capacidade própria, e todas as regras passam a ser stateful. As regras de firewall aplicam negação por padrão, como liberar só domínios aprovados. Sem custo adicional.",
+   "action": "Monte uma política NGFW em homologação com lista de domínios aprovados e grupos gerenciados de IPS, e compare com a política atual."
+  }
+ ]
+}
