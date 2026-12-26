@@ -1,0 +1,130 @@
+[
+ {
+  "d": "2026-12-11",
+  "t": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+  "p": "identity",
+  "s": "iam",
+  "x": "Accounts that disable role manager get a no-cost unused access analyzer for 120 days, previously 90, once per account."
+ },
+ {
+  "d": "2026-12-11",
+  "t": "AWS Sign-In now supports interface VPC endpoints in AWS GovCloud (US) Regions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-sign-in-vpc-govcloud-us/",
+  "p": "network",
+  "s": "signin",
+  "x": "GovCloud customers can reach Sign-In without public internet traffic and control access with VPC endpoint policies."
+ },
+ {
+  "d": "2026-12-11",
+  "t": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+  "p": "network",
+  "s": "nlb",
+  "x": "NLB encrypts routing information in QUIC Connection IDs, preventing external observers from tracking connections or mapping backends."
+ },
+ {
+  "d": "2026-12-11",
+  "t": "Microsoft Issues: CVE-2026-142748, CVE-2026-145705, and CVE-2026-105519",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-212-aws/",
+  "p": "threat",
+  "s": "windowsserver",
+  "x": "Bulletin covers Microsoft-identified issues, including remote code execution in .NET Framework on Windows Server affecting IIS."
+ },
+ {
+  "d": "2026-12-11",
+  "t": "CVE-2026-149916 - Potential denial of service after a key update or retry in s2n-quic FIPS builds",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-213-aws/",
+  "p": "network",
+  "s": "s2n-quic",
+  "x": "Remote unauthenticated peers can make FIPS-enabled s2n-quic servers drop all QUIC connections and stop accepting new ones."
+ },
+ {
+  "d": "2026-12-11",
+  "t": "CVE-2026-150127 - Resource exhaustion via crafted QUIC frames in s2n-quic",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-214-aws/",
+  "p": "network",
+  "s": "s2n-quic",
+  "x": "Crafted QUIC frames from remote unauthenticated actors might exhaust endpoint memory and CPU, causing denial of service."
+ },
+ {
+  "d": "2026-12-10",
+  "t": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+  "u": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+  "p": "ai",
+  "s": "securityarchitectagent",
+  "x": "Introduces Security Architect Agent for AWS, an MCP server for alignment with the AWS Security Reference Architecture."
+ },
+ {
+  "d": "2026-12-09",
+  "t": "AWS Workload Credentials Provider now supports Region failover for AWS Secrets Manager",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-workload-credentials-provider-failover/",
+  "p": "data",
+  "s": "secretsmanager",
+  "x": "The provider now retrieves secrets from a configured failover Region when the primary Region is unavailable."
+ },
+ {
+  "d": "2026-12-09",
+  "t": "Amazon Redshift simplifies federated permissions setup across multiple warehouses",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/redshift-federated-permissions-multi-warehouse",
+  "p": "identity",
+  "s": "redshift",
+  "x": "Data permissions defined once are enforced for trusted identity propagation identities across all warehouses in the account."
+ },
+ {
+  "d": "2026-12-09",
+  "t": "CVE-2026-146624 - Local Privilege Escalation in RES ssh_keygen PAM Module",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-211-aws/",
+  "p": "threat",
+  "s": "res",
+  "x": "RES before 2026.09 followed symbolic links in its ssh_keygen PAM module, enabling possible privilege escalation by authenticated non-admins."
+ },
+ {
+  "d": "2026-12-08",
+  "t": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+  "p": "identity",
+  "s": "sts",
+  "x": "Identity providers can now control which IAM roles OIDC principals assume, plus session name and maximum duration."
+ },
+ {
+  "d": "2026-12-08",
+  "t": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+  "p": "identity",
+  "s": "organizations",
+  "x": "Accounts join an organization only after someone with access to the primary email approves using a one-time passcode."
+ },
+ {
+  "d": "2026-12-08",
+  "t": "AWS Organizations adds one-time passcode verification for accepting organization invitations",
+  "u": "https://aws.amazon.com/blogs/security/aws-organizations-adds-one-time-verification-to-organization-invitations/",
+  "p": "identity",
+  "s": "organizations",
+  "x": "One-time passcodes sent to the invited account's primary email help prevent unauthorized transfers between organizations."
+ },
+ {
+  "d": "2026-12-08",
+  "t": "CVE-2026-146623 - Unverified ownership of the CDK bootstrap asset S3 bucket in the Aspire.Hosting.AWS .NET package",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-210-aws/",
+  "p": "posture",
+  "s": "cdk",
+  "x": "AWS .NET package versions 13.3.0 before 13.7.4 did not verify ownership of the CDK bootstrap asset S3 bucket."
+ },
+ {
+  "d": "2026-12-07",
+  "t": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+  "u": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+  "p": "data",
+  "s": "kms",
+  "x": "Post shows how to protect secrets encrypted with AWS KMS RSA keys using a quantum-resistant alternative."
+ },
+ {
+  "d": "2026-12-07",
+  "t": "Introducing Splunk SecOps on AWS: Agentic SecOps, built for AWS",
+  "u": "https://aws.amazon.com/blogs/security/introducing-splunk-secops-on-aws-agentic-secops-built-for-aws/",
+  "p": "threat",
+  "s": "splunksecops",
+  "x": "Introduces Splunk SecOps on AWS, described as agentic security operations built for AWS."
+ }
+]

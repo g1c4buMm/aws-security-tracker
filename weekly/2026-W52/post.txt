@@ -1,0 +1,35 @@
+AWS Security Weekly Radar, W51 and W52 (Dec 14 to 26)
+
+Two questions close my security reviews: who outside the company can reach our accounts, and how fast can we cut them off?
+
+𝗪𝗵𝗼 𝗰𝗮𝗻 𝗿𝗲𝗮𝗰𝗵 𝘆𝗼𝘂𝗿 𝗮𝗰𝗰𝗼𝘂𝗻𝘁𝘀:
+- AWS IAM Cross Organization Delegation and Access (CODA): a provider requests access to an account, OU or organization once, and the customer reviews each permission and the end date on one page. Engineers and agents get short-lived credentials tied to their own identity, and CloudTrail records who acted. Opt-in via AWS Support, on eligible Support plans.
+- IAM Identity Center now connects up to three SAML 2.0 identity providers to one instance, for subsidiaries, acquisitions or partners. Requires SCIM; 17 default Regions only.
+- AWS Organizations: changing the management account's primary email can now require multi-party approval; before, the root user acted alone.
+
+𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗼𝗳𝗳𝗲𝗻𝘀𝗶𝘃𝗲 𝗳𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸𝘀:
+- New AWS guide on ARTEX: in AWS incident response cases since August, nearly half began with exposed long-lived access keys, and about a third with instance credentials, with IMDSv1 the common factor. It maps each stage to GuardDuty findings and ships Athena hunts for artex and artx names.
+- AWS Network Firewall active threat defense carries indicators for 11 Agentic Offensive Frameworks such as ARTEX and HexStrike, no rule updates needed.
+- If your web ACL uses AWS WAF's Amazon IP reputation list, it now blocks the same frameworks. Pair it with the Anonymous IP list, rate-based rules and Bot Control.
+
+𝗣𝗼𝘀𝘁𝘂𝗿𝗲 𝗮𝗻𝗱 𝗰𝗿𝘆𝗽𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝘆:
+- AWS Security Hub core capabilities now come at no additional charge: findings from GuardDuty, Inspector, Security Hub CSPM and Macie across accounts, automation rules and Jira Cloud or ServiceNow tickets. You still pay for the services that generate findings.
+- AWS Continuum pentests now flag HTTPS endpoints without post-quantum key exchange over TLS 1.3 (N. Virginia and Oregon).
+- Amazon SES endpoints now negotiate hybrid post-quantum (ML-KEM) key exchange for clients that offer it.
+
+𝗔𝗹𝘀𝗼: Identity Store API to disable users, RDS key changes on restore, WAF anonymization labels, and Fall 2026 SOC reports with 188 services.
+
+𝗙𝗼𝗿 𝗟𝗔𝗧𝗔𝗠: financial services teams I work with still grant provider access through roles built by hand, account by account. CODA adds an approver, an end date and a per-person audit trail, outside opt-in Regions such as Mexico (Central).
+
+𝗪𝗵𝗲𝗿𝗲 𝘁𝗼 𝘀𝘁𝗮𝗿𝘁:
+1. List the IAM roles that third parties use in your accounts and pick one provider to move to CODA.
+2. Turn on Security Hub in every account and Region now that core has no extra charge.
+3. Run the ARTEX hunts on your CloudTrail and require IMDSv2 on every instance.
+
+What goes first in your January backlog?
+
+Links in the comments.
+
+Views are my own.
+
+#AWS #CloudSecurity #AWSSecurity #IAM #PostQuantum

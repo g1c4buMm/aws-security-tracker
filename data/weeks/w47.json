@@ -1,0 +1,586 @@
+[
+ {
+  "d": "2026-11-21",
+  "t": "AWS Certificate Manager now supports Amazon N2 certificates for mTLS",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/acm-amazon-n2-certificates/",
+  "p": "data",
+  "s": "acm",
+  "x": "ACM issues Amazon N2 certificates for mTLS and non-browser authentication."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Agent Registry now supports WebBotAuth bot registration",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/agent-registry-webbotauth-support/",
+  "p": "ai",
+  "s": "agentregistry",
+  "x": "WebBotAuth bots can be registered to verify legitimate bot traffic."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Lambda MicroVMs now supports customer managed keys in AWS KMS",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/lambda-microvms-customer-managed-keys/",
+  "p": "data",
+  "s": "lambda",
+  "x": "MicroVMs support customer managed KMS keys for encryption at rest."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Secrets Store CSI Driver Provider now supports AssumeRole for cross-account secret access",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-store-csi-driver-assumerole/",
+  "p": "data",
+  "s": "secretsmanager",
+  "x": "CSI Driver Provider assumes roles for cross-account secret access."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Agent Registry now offers naming and public discovery capabilities",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/agent-registry-naming-public-discovery/",
+  "p": "ai",
+  "s": "agentregistry",
+  "x": "Verified domain names can be attached to agents and tools."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "Amazon VPC IPAM policies now support automated internet firewall and AWS Lambda Web Functions and MicroVMs",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/vpc-ipam-policies-firewall-lambda/",
+  "p": "network",
+  "s": "vpcipam",
+  "x": "IPAM policies cover automated internet firewall, Lambda Web Functions and MicroVMs."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "Amazon RDS for Db2 now supports object-level audit policies",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-rds-db2-supports-object-level-audit-policies",
+  "p": "data",
+  "s": "rdsdb2",
+  "x": "Object-level audit policies control which database objects are audited."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "CVE-2026-133199 - Incorrect privilege assignment on reused e-mail addresses or group names in AWS ssosync",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-194-aws/",
+  "p": "identity",
+  "s": "ssosync",
+  "x": "Reused emails or group names might inherit Identity Center group access."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "CVE-2026-130901 - Improper limitation of a pathname to a restricted directory in Amazon awslabs.document-loader-mcp-server",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-195-aws/",
+  "p": "ai",
+  "s": "documentloadermcp",
+  "x": "Crafted documents might let actors read files outside the base directory."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Private CA now supports X.509 IAM condition keys",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-private-ca-x509-iam-keys/",
+  "p": "identity",
+  "s": "privateca",
+  "x": "IAM condition keys allow or deny issuance by certificate attributes."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Quick introduces enterprise guardrails (preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-enterprise-guardrails-preview/",
+  "p": "ai",
+  "s": "quick",
+  "x": "Preview guardrails control content safety and sensitive information in prompts."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Quick now supports group assignments for custom permissions and limit profiles",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-group-assignments-custom-permissions-limit-profiles/",
+  "p": "identity",
+  "s": "quick",
+  "x": "Custom permissions and limit profiles assignable to IdP groups."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS DevOps Agent achieves FedRAMP Class D Certification in AWS GovCloud (US-West)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-devops-agent-fedramp-class-d/",
+  "p": "posture",
+  "s": "devopsagent",
+  "x": "DevOps Agent certified FedRAMP Class D in GovCloud."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "Amazon Cognito extends multi-Region replication to additional AWS Regions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-mrr-opt-in-regions/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "Multi-Region replication now supports additional Regions."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "AWS Network Firewall introduces automated Internet firewall (Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-automated-internet/",
+  "p": "network",
+  "s": "networkfirewall",
+  "x": "Preview centrally configures Network Firewall on VPC internet gateways."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "Scope down permissions of existing sessions using AWS STS GetScopedCredentials",
+  "u": "https://aws.amazon.com/blogs/security/scope-down-permissions-of-existing-sessions-using-aws-sts-getscopedcredentials/",
+  "p": "ai",
+  "s": "sts",
+  "x": "Explains GetScopedCredentials to limit agent and sub-agent permissions."
+ },
+ {
+  "d": "2026-11-20",
+  "t": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
+  "u": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+  "p": "threat",
+  "s": "threatintel",
+  "x": "Amazon Threat Intelligence saw Cairn agents find a path traversal zero-day and reach a root shell with minimal human involvement."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "CVE-2026-114938 - OpenJDK Base64 Decoder Intrinsic Out-of-Bounds Write Issue",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-189-aws/",
+  "p": "threat",
+  "s": "openjdk",
+  "x": "Base64 decoder memory issue on AVX-512 x86-64; November updates fix it."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "Amazon Inspector Code Security adds GitHub Enterprise Server and private connectivity",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/inspector-code-ghes-private-network/",
+  "p": "threat",
+  "s": "inspector",
+  "x": "Code Security adds GitHub Enterprise Server and private network connectivity."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "AWS Site-to-Site VPN now supports post-quantum key exchanges",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/site-to-site-vpn-post-quantum/",
+  "p": "network",
+  "s": "sitetositevpn",
+  "x": "VPN tunnels now support post-quantum key exchanges."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "AWS Network Firewall launches explicit proxy functionality and NAT Gateway association",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-proxy-nat-gateway/",
+  "p": "network",
+  "s": "networkfirewall",
+  "x": "NAT Gateway association enables explicit proxy and transparent firewall modes."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "Amazon Cognito now supports dynamic client registration",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-dynamic-client-registration/",
+  "p": "ai",
+  "s": "cognito",
+  "x": "Dynamic client registration lets MCP clients and agents register at runtime."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "Amazon Bedrock AgentCore Identity adds private certificate authority support",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-agentcore-identity-private-ca/",
+  "p": "ai",
+  "s": "agentcoreidentity",
+  "x": "Custom OAuth providers can trust certificates from private CAs."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "AWS Network Load Balancer now supports mutual TLS authentication",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-load-balancer-mtls/",
+  "p": "network",
+  "s": "nlb",
+  "x": "NLB verifies client certificates for mutual TLS."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "AWS Continuum for Penetration Testing now supports pause and resume",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/continuum-pentest-pause-resume/",
+  "p": "threat",
+  "s": "continuum",
+  "x": "Running penetration tests can be paused and resumed from checkpoints."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "AWS STS announces GetScopedCredentials to scope down permissions at runtime",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/",
+  "p": "identity",
+  "s": "sts",
+  "x": "New API scopes down permissions of existing temporary credentials."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "Amazon Cognito now supports AWS Secrets Manager for app client secrets",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-secrets-manager-integration/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "App client secrets can be stored and managed in Secrets Manager."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "AWS WAF launches new Security Analytics Dashboard for real-time investigations",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/02/aws-waf-security-analytics-dashboard/",
+  "p": "network",
+  "s": "waf",
+  "x": "New dashboard unifies traffic from all web ACLs for investigations."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "PHP Foundation Security Releases – November 19, 2026",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-190-aws/",
+  "p": "threat",
+  "s": "php",
+  "x": "PHP releases address 17 issues across four branches."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "IAM Roles Anywhere now supports aliases to simplify workload configuration",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-roles-anywhere-alias/",
+  "p": "identity",
+  "s": "rolesanywhere",
+  "x": "Readable aliases for trust anchors, profiles and CRLs."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "Amazon Cognito now supports client ID metadata documents",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-client-id-metadata-documents/",
+  "p": "ai",
+  "s": "cognito",
+  "x": "CIMD lets MCP clients and agents sign users in without separate registration."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "Introducing the new AWS WAF security analytics dashboard",
+  "u": "https://aws.amazon.com/blogs/security/introducing-the-new-aws-waf-security-analytics-dashboard/",
+  "p": "network",
+  "s": "waf",
+  "x": "Introduces a security analytics dashboard spanning web ACLs, domains and Regions."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "CVE-2026-132607 - GCM authentication tag length downgrade in Amazon S3 Encryption Client for PHP",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-191-aws/",
+  "p": "data",
+  "s": "s3encryptionclient",
+  "x": "PHP client did not verify AES-GCM authentication tag length."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "Issue with nginx HTTP/2 Implementation",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-192-aws/",
+  "p": "network",
+  "s": "nginx",
+  "x": "nginx HTTP/2 issues fixed in 1.30.7 and 1.31.9."
+ },
+ {
+  "d": "2026-11-19",
+  "t": "CVE-2026-132825 and related issues – Ruby regular expression engine and string case conversion",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-193-aws/",
+  "p": "threat",
+  "s": "ruby",
+  "x": "CRuby regex and case conversion flaws could allow remote code execution."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "Amazon Aurora DSQL now supports audit logging",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-aurora-dsql-audit-logging/",
+  "p": "data",
+  "s": "auroradsql",
+  "x": "Database audit logging captures SQL statements executed on clusters."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "AWS Control Tower now supports existing Amazon S3 bucket for log delivery",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/control-tower-existing-s3-log-bucket/",
+  "p": "posture",
+  "s": "controltower",
+  "x": "Existing S3 buckets can store Config and CloudTrail logs."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "AWS IAM account access manager is now even easier to deploy and use",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-account-access-manager-easier/",
+  "p": "identity",
+  "s": "iam",
+  "x": "Account access manager gains managed policies, IaC support and partner integrations."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "Amazon Cognito now supports point-in-time recovery",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-point-in-time-recovery/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "Point-in-time recovery restores user pool user data."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "Amazon CloudFront Announces WebSocket and gRPC Support for Origin Mutual TLS",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cloudfront-origin-mtls-websockets-grpc/",
+  "p": "network",
+  "s": "cloudfront",
+  "x": "Origin mTLS now covers WebSocket and gRPC traffic."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "CVE-2026-130638 - Path traversal in the object detection dataset preparation tool in AutoGluon MultiModal",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-188-aws/",
+  "p": "ai",
+  "s": "autogluon",
+  "x": "Crafted dataset archives might let attackers write arbitrary files."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "Detecting cross-cloud lateral movement with AWS Security Hub",
+  "u": "https://aws.amazon.com/blogs/security/detecting-cross-cloud-lateral-movement-with-aws-security-hub/",
+  "p": "threat",
+  "s": "securityhub",
+  "x": "Explains detecting attackers who follow compromised identities into a second cloud."
+ },
+ {
+  "d": "2026-11-18",
+  "t": "Step-up authentication: how to right-size authentication to risk",
+  "u": "https://aws.amazon.com/blogs/security/step-up-authentication-how-to-right-size-authentication-to-risk/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "Explains matching authentication strength to the risk of each user action."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Amazon Route 53 Resolver DNS Firewall now supports automated allow-list generation",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/route-53-dns-firewall-auto-allowlists/",
+  "p": "network",
+  "s": "route53resolver",
+  "x": "DNS Firewall generates allow-lists from observed VPC DNS queries."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "AWS IAM announces Access Troubleshooter to debug access denied errors",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-access-troubleshooter/",
+  "p": "identity",
+  "s": "iam",
+  "x": "Access Troubleshooter shows full authorization context behind access denied errors."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "AWS Workload Credentials Provider adds container support for ACM certificates",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/acm-certificates-container-support/",
+  "p": "data",
+  "s": "acm",
+  "x": "Workload Credentials Provider exports ACM certificates to ECS, EKS and Docker containers."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "AWS Security Hub extends unified security management to Google Cloud Platform",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/",
+  "p": "posture",
+  "s": "securityhub",
+  "x": "Security Hub now monitors Google Cloud resources for posture and vulnerabilities."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "AWS Transit Gateway now shares resource context with firewalls for segmentation policies",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/transit-gateway-firewall-context-sharing/",
+  "p": "network",
+  "s": "transitgateway",
+  "x": "Firewall policies can reference VPCs, subnets, security groups and attachments."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Amazon Route 53 Resolver DNS Firewall now supports Infoblox Threat Defense (Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/route53-dns-firewall-infoblox-preview/",
+  "p": "network",
+  "s": "route53resolver",
+  "x": "Preview applies Infoblox threat intelligence in DNS Firewall rules."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "AWS WAF announces simplified onboarding for Bot Control targeted protection",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-waf-bot-control-onboarding/",
+  "p": "network",
+  "s": "waf",
+  "x": "One setting enables targeted Bot Control for CloudFront distributions."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Amazon S3 adds post-quantum TLS key exchange support to additional S3 endpoints",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-post-quantum-tls-key-exchange-support/",
+  "p": "data",
+  "s": "s3",
+  "x": "Post-quantum TLS extends to S3 Vectors and PrivateLink interface endpoints."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Amazon S3 now provides post-quantum TLS visibility in AWS CloudTrail",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-s3-post-quantum-tls-aws-cloudtrail/",
+  "p": "data",
+  "s": "s3",
+  "x": "CloudTrail records TLS key exchange algorithm for S3 requests."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Amazon Corretto November 2026 Critical Security Patch Updates",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-corretto-nov-2026-updates/",
+  "p": "threat",
+  "s": "corretto",
+  "x": "Critical security patch updates released for Corretto versions."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "AWS Config announces managed conformance packs",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-config-managed-conformance-packs",
+  "p": "posture",
+  "s": "config",
+  "x": "AWS-maintained conformance packs evaluate resources against chosen compliance frameworks."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Amazon Cognito now supports authentication level and method token claims",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-cognito-acr-amr-token/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "ACR and AMR claims added to access, ID and refresh tokens."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "CVE-2026-130621- Time-of-check time-of-use race condition in the port selection in AWS efs-utils",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-186-aws/",
+  "p": "data",
+  "s": "efsutils",
+  "x": "Race condition might expose other EFS or S3 file systems on shared hosts."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "AWS Security Hub now infers resource criticality from installed software and usage",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-resource-criticality/",
+  "p": "posture",
+  "s": "securityhub",
+  "x": "Installed software and usage now inform resource criticality for exposure ranking."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "CVE-2026-130622 and CVE-2026-130623 - Incorrect authorization in credential loading and handling for namespace-scoped issuers in AWS Private CA Connector for Kubernetes (aws-privateca-issuer)",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-187-aws/",
+  "p": "identity",
+  "s": "privatecaissuer",
+  "x": "Namespace issuers might obtain certificates signed by another namespace's CA."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Amazon ECR now supports global authentication tokens for private registries",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/global-authentication-amazon-ecr",
+  "p": "identity",
+  "s": "ecr",
+  "x": "One global authentication token works for private registries across Regions."
+ },
+ {
+  "d": "2026-11-17",
+  "t": "Introducing simplified onboarding for AWS WAF Bot Control at the targeted inspection level",
+  "u": "https://aws.amazon.com/blogs/security/introducing-simplified-onboarding-for-aws-waf-bot-control-at-the-targeted-inspection-level/",
+  "p": "network",
+  "s": "waf",
+  "x": "Announces simplified Targeted Bot Control onboarding and bot confidence levels."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS Secrets Manager adds managed external secrets support for Auth0, Okta, and Palo Alto Networks",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/secrets-manager-managed-external-secrets-auth0-okta-palo-alto/",
+  "p": "data",
+  "s": "secretsmanager",
+  "x": "Managed external secrets now cover Auth0, Okta and Palo Alto Networks."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "IAM Identity Center now supports VPC endpoints and network access controls",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-identity-center-vpc-endpoints/",
+  "p": "identity",
+  "s": "identitycenter",
+  "x": "Interface VPC endpoints and network access controls keep traffic private."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS Network Firewall now supports context-aware rules with AWS Transit Gateway-attached firewalls",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/network-firewall-context-aware-rules/",
+  "p": "network",
+  "s": "networkfirewall",
+  "x": "Transit Gateway-attached firewalls can use context-aware rules."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS Backup adds logically air-gapped vault support for Amazon RDS",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-air-gapped-vault-rds/",
+  "p": "data",
+  "s": "backup",
+  "x": "Logically air-gapped vaults now support RDS DB instances."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS IAM Identity Center now supports ForceAuthn in SAML requests",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-identity-center-reauth/",
+  "p": "identity",
+  "s": "identitycenter",
+  "x": "Option to force IdP re-authentication when interactive sessions expire."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS Security Hub now detects when vulnerable software is running on Amazon EC2 instances",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-detects-vulnerable-software/",
+  "p": "threat",
+  "s": "securityhub",
+  "x": "Detects known-vulnerable software actively running on EC2 instances."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS Security Hub Network Scanning now supports scanning Amazon Relational Database Service (Amazon RDS) database instances",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-network-scanning-rds/",
+  "p": "posture",
+  "s": "securityhub",
+  "x": "Network Scanning finds internet-reachable RDS DB instances."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS WAF advanced rate-based rules are now available in AWS GovCloud (US), Thailand, and Mexico",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-advanced-rate-rules-available/",
+  "p": "network",
+  "s": "waf",
+  "x": "Advanced rate-based rules reach Mexico, Thailand and GovCloud Regions."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "AWS KMS now supports key sharing with AWS Resource Access Manager",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/kms-key-sharing-resource-access-manager/",
+  "p": "data",
+  "s": "kms",
+  "x": "Share KMS keys across accounts, organizations, roles and users through RAM."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "CVE-2026-129266 - Arbitrary local file read via unvalidated resource location in model archive metadata in Deep Java Library",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-183-aws/",
+  "p": "ai",
+  "s": "djl",
+  "x": "Versions 0.7.0 to 0.38.0 might allow remote arbitrary file reads."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "CVE-2026-126816 - Path traversal and arbitrary file write in the cost report generator of aws-pricing-mcp-server",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-184-aws/",
+  "p": "ai",
+  "s": "pricingmcp",
+  "x": "Actors influencing the agent might write content to arbitrary paths."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "CVE-2026-126681 - Improper restriction of intended endpoints in AWS Labs Timestream for InfluxDB MCP Server",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-185-aws/",
+  "p": "ai",
+  "s": "timestreammcp",
+  "x": "Prompt injection might let remote actors obtain the InfluxDB API token."
+ },
+ {
+  "d": "2026-11-16",
+  "t": "Amazon EBS now supports associating additional KMS keys with snapshots",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/ebs-snapshots-associate-kms-keys/",
+  "p": "data",
+  "s": "ebs",
+  "x": "Additional KMS keys on snapshots allow sharing without re-encryption."
+ }
+]

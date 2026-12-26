@@ -1,0 +1,10 @@
+Links (1/2)
+Identity for agents
+- https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/
+- https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/
+- https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/
+- https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/
+Agent governance
+- https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/
+- https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/
+- https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/

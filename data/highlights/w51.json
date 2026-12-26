@@ -1,0 +1,87 @@
+{
+ "w": 51,
+ "lang": "pt",
+ "headline": "Semana de acesso de terceiros e defesa contra ataques agênticos: o IAM lança o CODA para acesso delegado entre organizações, o Identity Center aceita até três provedores de identidade, o Security Hub passa a ter recursos essenciais sem custo adicional e a AWS reforça a defesa contra o ARTEX e outros frameworks ofensivos agênticos no Network Firewall, no WAF e com um guia de detecção.",
+ "items": [
+  {
+   "d": "2026-12-16",
+   "t": "AWS Identity and Access Management launches Cross Organization Delegation and Access",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/",
+   "p": "identity",
+   "s": "AWS IAM",
+   "priority": "high",
+   "why": "Parceiros, MSPs e times centrais pedem acesso uma vez a uma conta, OU ou organização, e o cliente aprova cada permissão e a data de término em uma página. Cada engenheiro ou agente recebe credenciais curtas ligadas à própria identidade, e o CloudTrail do cliente registra quem agiu. Opt-in, sem custo adicional com Business Support+, Enterprise Support, Unified Operations ou Partner-Led Support, fora das Regiões opt-in.",
+   "action": "Liste as roles IAM usadas por terceiros e escolha um provedor para migrar para o CODA."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "AWS IAM Identity Center now supports multiple external identity providers",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/",
+   "p": "identity",
+   "s": "IAM Identity Center",
+   "priority": "high",
+   "why": "Até três provedores SAML 2.0 em uma instância, cada um provisionando os próprios usuários e grupos, para subsidiárias, aquisições ou parceiros. Exige provedor externo com SCIM e está nas 17 Regiões comerciais habilitadas por padrão.",
+   "action": "Mapeie as instâncias do Identity Center criadas só para atender um segundo provedor de identidade."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "AWS Security Hub now includes core capabilities at no additional charge",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/",
+   "p": "posture",
+   "s": "AWS Security Hub",
+   "priority": "high",
+   "why": "Visualizar, triar e responder a achados de GuardDuty, Inspector, CSPM e Macie em todas as contas e Regiões, com regras de automação e tickets no Jira e no ServiceNow, deixa de exigir o plano Essentials. Os serviços que geram os achados continuam cobrados.",
+   "action": "Ative o Security Hub em todas as contas e Regiões e integre ao sistema de tickets."
+  },
+  {
+   "d": "2026-12-14",
+   "t": "AWS Network Firewall now detects Agentic Offensive Frameworks",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks",
+   "p": "threat",
+   "s": "AWS Network Firewall",
+   "priority": "high",
+   "why": "Os grupos de regras gerenciadas de active threat defense passam a incluir indicadores de frameworks ofensivos agênticos, como ARTEX e HexStrike, sem atualização de regras pelo cliente.",
+   "action": "Confirme que o active threat defense está ativo nas políticas do Network Firewall."
+  },
+  {
+   "d": "2026-12-17",
+   "t": "AWS WAF now detects Agentic Offensive Framework infrastructure",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/",
+   "p": "threat",
+   "s": "AWS WAF",
+   "priority": "medium",
+   "why": "A lista de reputação de IP da Amazon passa a bloquear requisições de infraestrutura ligada a esses frameworks. A AWS recomenda combinar com a lista de IPs anônimos, regras por taxa e Bot Control.",
+   "action": "Adicione a lista de reputação de IP às protection packs das aplicações expostas."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "AWS Continuum for penetration testing now includes post-quantum TLS checks",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/",
+   "p": "data",
+   "s": "AWS Continuum",
+   "priority": "medium",
+   "why": "O pentest aponta endpoints HTTPS que não aceitam troca de chaves pós-quântica no TLS 1.3 e indica a política de segurança para ALB, NLB ou API Gateway. No Continuum, em N. Virginia e Oregon; no AWS Security Agent, nas 15 Regiões.",
+   "action": "Rode um pentest e use o achado informativo como inventário de endpoints a atualizar."
+  },
+  {
+   "d": "2026-12-16",
+   "t": "Amazon RDS simplifies encryption changes and cross-account snapshot restores",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/",
+   "p": "data",
+   "s": "Amazon RDS",
+   "priority": "medium",
+   "why": "O RDS cifra uma instância sem criptografia ou troca a chave KMS ao restaurar snapshot, restaurar para um ponto no tempo ou criar réplica de leitura.",
+   "action": "Liste instâncias RDS sem criptografia e planeje a migração na próxima janela."
+  },
+  {
+   "d": "2026-12-18",
+   "t": "How to detect and defend against ARTEX AI agent activity in your AWS environment",
+   "u": "https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/",
+   "p": "threat",
+   "s": "Amazon GuardDuty",
+   "priority": "high",
+   "why": "Guia da AWS contra o ARTEX e outros 10 frameworks ofensivos agênticos. Nos eventos atendidos pelo AWS CIRT desde agosto, quase metade começou com chaves de acesso de longa duração expostas e cerca de um terço com credenciais de instâncias que ainda aceitavam IMDSv1. O guia mapeia cada comportamento para achados do GuardDuty e traz consultas Athena para nomes que começam com artex ou artx.",
+   "action": "Rode as consultas Athena do guia no CloudTrail da organização e exija IMDSv2 em todas as instâncias."
+  }
+ ]
+}

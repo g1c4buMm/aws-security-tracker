@@ -1,0 +1,36 @@
+AWS Security Weekly Radar, W49 (30 November to 6 December 2026), re:Invent edition
+
+The question I hear most from security leaders in Latin America this year: when an AI agent calls an API, who made that call? At re:Invent, AWS gave agents their own identity and moved more security work to agents that act inside guardrails we define.
+
+𝗜𝗱𝗲𝗻𝘁𝗶𝘁𝘆 𝗳𝗼𝗿 𝗮𝗴𝗲𝗻𝘁𝘀:
+- IAM agent and workload identity (preview): each agent gets its own SPIFFE-compliant identity on top of IAM roles, usable in policies and audited in CloudTrail (Dec 1).
+- EKS Pod Identity extends it to pods, with short-lived JWT and X.509 credentials that renew on their own (preview, Dec 1).
+- Private CA service-affiliated mode (GA): a CA you own that only one AWS service can issue from, starting with IAM for agents (Dec 1).
+- AWS Credential Daemon (open source, CLI integration in preview): takes long-lived credentials out of plaintext files on macOS and Linux developer machines (Dec 4).
+
+𝗔𝗴𝗲𝗻𝘁 𝗴𝗼𝘃𝗲𝗿𝗻𝗮𝗻𝗰𝗲:
+- Agent Registry fleet view (GA): one view of agents across the organization, with risk signals and one-click quarantine for AgentCore Runtime agents (Dec 1).
+- AgentCore policy third-party guardrails (GA): partner detections feed an allow or deny decision enforced outside the agent's code (Dec 1).
+- Continuum for agents (gated preview): finds agents across AWS, Azure and Google Cloud, including unregistered ones (Dec 1).
+
+𝗦𝗲𝗰𝘂𝗿𝗶𝘁𝘆 𝗼𝗽𝗲𝗿𝗮𝘁𝗶𝗼𝗻𝘀:
+- Continuum for penetration testing, formerly AWS Security Agent: continuous pentest in CI/CD and STRIDE threat modeling are now GA (Dec 1).
+- Continuum for threats (gated preview): investigates GuardDuty, CloudTrail and Config signals; each response type starts in learn mode, with human approval (Dec 1).
+- Continuum for software supply chain (preview): blocks malicious open-source packages and MCP servers before install (Dec 1).
+
+𝗖𝗼𝗺𝗽𝗹𝗶𝗮𝗻𝗰𝗲 𝗮𝗻𝗱 𝗮𝘂𝗱𝗶𝘁:
+- CloudFormation and CDK add 88 AWS-managed proactive controls; the data-in-use checks warn by default and can be set to stop the deployment (Nov 30).
+- AWS Assurance (GA): continuous evidence collection mapped to 15+ frameworks, including SOC 2, PCI DSS and NIST 800-53, in five launch Regions (Dec 1).
+
+𝗙𝗼𝗿 𝗟𝗔𝗧𝗔𝗠:
+The Continuum previews start in US and Europe Regions, and Assurance adds Sydney and Tokyo. IAM agent identity covers all commercial Regions, São Paulo included, and the EKS version all but two Middle East Regions.
+
+𝗠𝘆 𝘀𝘂𝗴𝗴𝗲𝘀𝘁𝗲𝗱 𝗳𝗶𝗿𝘀𝘁 𝘀𝘁𝗲𝗽𝘀:
+1. List every agent you run and the role it uses, with one named owner each.
+2. Pilot agent and workload identity on one EKS workload in a non-production account.
+3. Remove plaintext keys from laptops where coding agents run.
+
+Links in the comments. Which of these goes into your 2027 security plan?
+
+Views are my own.
+#AWS #CloudSecurity #AWSSecurity #reInvent #AIAgents #Identity

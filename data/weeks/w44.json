@@ -1,138 +1,322 @@
 [
  {
-  "d": "2026-10-26",
-  "t": "AWS Key Management Service now supports ML-KEM for post-quantum key encapsulation",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/kms-ml-kem-post-quantum/",
-  "p": "data",
-  "s": "AWS KMS",
-  "x": "AWS KMS now supports ML-KEM (NIST FIPS 203) with ML-KEM-512, 768 and 1024 key specs, with private keys protected in FIPS 140-3 Level 3 HSMs."
- },
- {
-  "d": "2026-10-26",
-  "t": "AWS IAM Identity Center now supports cross-Region trusted identity propagation",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-iam-identity-center-cross-region-tip/",
-  "p": "identity",
-  "s": "AWS IAM Identity Center",
-  "x": "Trusted identity propagation now carries the user's identity to AWS services in other Regions, keeping per-user access control and auditing."
- },
- {
-  "d": "2026-10-26",
-  "t": "AWS Glue Data Catalog now supports OAuth for Apache Iceberg REST Catalog APIs",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/glue-catalog-oauth-iceberg-rest/",
-  "p": "identity",
-  "s": "AWS Lake Formation",
-  "x": "Iceberg REST Catalog APIs accept OAuth 2.0 bearer tokens obtained by exchanging an OIDC token, so partners query tables without AWS credentials; IAM and Lake Formation still govern access."
- },
- {
-  "d": "2026-10-28",
-  "t": "AWS IAM Identity Center's Identity Store now supports change notifications through Amazon EventBridge",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-identity-store-change-notifications/",
-  "p": "identity",
-  "s": "AWS IAM Identity Center",
-  "x": "Identity Store sends EventBridge events when users, groups, group memberships or the identity store are created, updated or deleted."
- },
- {
-  "d": "2026-10-28",
-  "t": "AWS Agent Registry is now available in four additional AWS Regions",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-agent-registry-four-regions/",
+  "d": "2026-10-30",
+  "t": "Amazon Bedrock expands API support and introduces Cross-Region Inferencing for OpenAI models in AWS GovCloud (US)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/bedrock-openai-runtime-govcloud/",
   "p": "ai",
-  "s": "Amazon Bedrock AgentCore",
-  "x": "AWS Agent Registry adds London, Frankfurt, Ohio and Canada (Central), reaching nine Regions."
- },
- {
-  "d": "2026-10-28",
-  "t": "Quick now supports smart approvals for agentic actions",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/quick-smart-approvals-agentic-actions/",
-  "p": "ai",
-  "s": "Amazon Quick",
-  "x": "Smart approvals adds a review layer that cuts unnecessary approval prompts while keeping human oversight of the agent actions that matter most."
- },
- {
-  "d": "2026-10-28",
-  "t": "Amazon EKS Dashboard now provides fleet-wide visibility into certificate authority (CA) rotation",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-eks-dashboard-fleet-wide-visibility-certificate-authority-ca-rotation/",
-  "p": "posture",
-  "s": "Amazon EKS",
-  "x": "The Amazon EKS Dashboard now gives a consolidated view of certificate authority rotation across clusters, Regions and accounts."
- },
- {
-  "d": "2026-10-28",
-  "t": "AWS Backup adds restore testing support for Amazon Redshift",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-backup-adds-redshift-restore-testing/",
-  "p": "data",
-  "s": "AWS Backup",
-  "x": "AWS Backup restore testing now covers Amazon Redshift, confirming backups restore successfully and measuring restore time."
- },
- {
-  "d": "2026-10-29",
-  "t": "Amazon Aurora now supports post-quantum TLS key exchange",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aurora-postgresql-post-quantum-tls-key-exchange/",
-  "p": "data",
-  "s": "Amazon Aurora",
-  "x": "Aurora PostgreSQL 18 and higher lets you set the ssl_groups parameter to select post-quantum TLS key exchange groups for data in transit."
- },
- {
-  "d": "2026-10-29",
-  "t": "ACM now supports ACME for public certificates in AWS GovCloud (US)",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/acm-acme-support-govcloud-us/",
-  "p": "data",
-  "s": "AWS Certificate Manager",
-  "x": "ACM ACME support reaches AWS GovCloud (US-East) and (US-West), automating public certificate issuance and renewal with ACMEv2 clients."
- },
- {
-  "d": "2026-10-29",
-  "t": "AWS Backup now supports cross-account management and cross-account backup in the AWS European Sovereign Cloud",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-backup-cross-account-esc/",
-  "p": "posture",
-  "s": "AWS Backup",
-  "x": "Cross-account management, cross-account backup and delegated administrators are now available in the AWS European Sovereign Cloud (Germany) Region."
- },
- {
-  "d": "2026-10-29",
-  "t": "Amazon SageMaker Unified Studio now supports custom designations",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/sagemaker-custom-designations/",
-  "p": "identity",
-  "s": "Amazon SageMaker",
-  "x": "Custom designations are named permission sets that administrators assign to project members for separation of duties, up to 10 per domain."
- },
- {
-  "d": "2026-10-29",
-  "t": "AWS Step Functions workflows now available as AI agent tools",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/step-functions-workflows-ai-agent-tools/",
-  "p": "ai",
-  "s": "Amazon Bedrock AgentCore",
-  "x": "Agents call Step Functions workflows as tools through AgentCore Gateway, and each step runs exactly as defined."
+  "s": "bedrock",
+  "x": "Amazon Bedrock now supports the OpenAI GPT-5.6 models (Terra and Luna) on the bedrock-runtime endpoint, with support for the Responses, Converse, and Chat Completions APIs in AWS GovCloud (US). It..."
  },
  {
   "d": "2026-10-30",
-  "t": "AWS WAF announces automatic SDK integration for Amazon CloudFront distributions",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-waf-automatic-sdk-integration-amazon-cloudfront/",
-  "p": "network",
-  "s": "AWS WAF",
-  "x": "CloudFront adds the AWS WAF JavaScript SDK script tag to served HTML, supplying client signals for Bot Control targeted, ATP and ACFP with no code change."
+  "t": "Web Search now available on Kiro in AWS GovCloud (US)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/kiro-web-search-aws-govcloud-us/",
+  "p": "ai",
+  "s": "govcloud",
+  "x": "Kiro web search gives the agent real-time access to current information on the internet, so its answers draw on up-to-date search results and page content. The agent uses web search automatically..."
  },
  {
   "d": "2026-10-30",
-  "t": "Amazon MSK now supports TLS 1.3 for data in transit",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-msk-tls/",
+  "t": "Amazon Connect Customer automatically saves in-progress emails as drafts",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-connect-email-draft-save/",
   "p": "data",
-  "s": "Amazon MSK",
-  "x": "MSK Provisioned clusters accept TLS 1.3 through named security policies, including mixed TLS 1.2 and 1.3 policies and TLS 1.3 only policies."
- },
- {
-  "d": "2026-10-30",
-  "t": "Amazon CloudFront now provides viewer ISP and post-quantum TLS details",
-  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/cloudfront-viewer-isp-post-quantum-visbility/",
-  "p": "network",
-  "s": "Amazon CloudFront",
-  "x": "CloudFront can forward the CloudFront-Viewer-ISP and CloudFront-Viewer-TLS-Details headers, showing whether each viewer connection used post-quantum cryptography."
+  "s": "connect",
+  "x": "Amazon Connect Customer automatically saves in-progress emails as drafts, helping agents resume work without losing progress when connectivity is interrupted or when their browser is accidentally..."
  },
  {
   "d": "2026-10-30",
   "t": "Daybreak Red from OpenAI now available to eligible customers on Amazon Bedrock in AWS GovCloud (US-East)",
   "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/openai-daybreak-red-govcloud-east/",
   "p": "ai",
-  "s": "Amazon Bedrock",
-  "x": "Daybreak Red (GPT-5.6 Cyber), built for authorized vulnerability research, is available to enrolled customers in US East (Ohio) and AWS GovCloud (US-East)."
+  "s": "bedrock",
+  "x": "Security teams need powerful tools to find vulnerabilities, test exploits, and build defenses. Daybreak Red from OpenAI is now available to eligible customers on Amazon Bedrock in AWS GovCloud..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "Amazon CloudFront now provides viewer ISP and post-quantum TLS details",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/cloudfront-viewer-isp-post-quantum-visbility/",
+  "p": "network",
+  "s": "cloudfront",
+  "x": "Amazon CloudFront can now forward two new optional headers to your origin. The CloudFront-Viewer-ISP header contains the name of the viewer's internet service provider (ISP), so you can see which..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "Amazon MSK now supports TLS 1.3 for data in transit",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-msk-tls/",
+  "p": "data",
+  "s": "msk",
+  "x": "Amazon MSK now supports version 1.3 of Transport Layer Security (TLS) protocol for MSK Provisioned clusters through encryption policies. TLS 1.3 delivers faster, more secure encryption for streaming..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "Amazon RDS for Oracle no longer requires automatic minor version upgrades for JVM, Spatial, Locator, and OLAP options",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/oracle-jvm-spatial-locator-olap-options-amvu-optional/",
+  "p": "data",
+  "s": "rds",
+  "x": "Amazon Relational Database Service (Amazon RDS) for Oracle now lets you turn off automatic minor version upgrades on new and existing DB instances that use the JVM, Spatial, Locator, or OLAP option...."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "AWS WAF announces automatic SDK integration for Amazon CloudFront distributions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-waf-automatic-sdk-integration-amazon-cloudfront/",
+  "p": "threat",
+  "s": "waf",
+  "x": "AWS WAF announces automatic SDK integration for Amazon CloudFront distributions. When you enable it, CloudFront adds the script tag for the AWS WAF JavaScript SDK to the HTML it serves, with no..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "Amazon Connect Customer now supports versioning and aliasing for flows",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/connect-flows-versioning-aliasing/",
+  "p": "ai",
+  "s": "connect",
+  "x": "Amazon Connect Customer now supports versioning and aliasing for flows and flow modules, simplifying how you build, test, and deploy customer experience flows while minimizing impact to live..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "Managed Prometheus collectors now support Amazon MSK consumer-group metrics",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/prometheus-collectors-msk-metrics/",
+  "p": "posture",
+  "s": "msk",
+  "x": "Managed Prometheus collectors now support Amazon MSK consumer-group metrics for Amazon Managed Service for Prometheus and Amazon CloudWatch. The integration collects Kafka exporter metrics and..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "Amazon Quick Introduces Quick Essentials",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-quick-essentials/",
+  "p": "ai",
+  "s": "quick",
+  "x": "Amazon Quick introduces Quick Essentials for enterprises. The plan makes it easier for organizations to get started with all the features of Quick such as AI-powered chat, Research, Flows, and Apps,..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "Amazon SageMaker AI inference now supports GPU partitioning for real-time endpoints",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/sagemaker-gpu-partitioning/",
+  "p": "ai",
+  "s": "sagemaker",
+  "x": "Amazon SageMaker AI inference now supports GPU partitioning, enabling you to run several models on a single GPU instead of dedicating a whole accelerator to each one. Using NVIDIA Multi-Instance GPU..."
+ },
+ {
+  "d": "2026-10-30",
+  "t": "AWS Glue Data Catalog now supports Apache Iceberg table optimization in the US West (N. California) Region",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/glue-data-catalog-optimizers-us-west-1/",
+  "p": "data",
+  "s": "glue",
+  "x": "AWS Glue Data Catalog now supports automatic table optimization for Apache Iceberg tables in the US West (N. California) Region. Apache Iceberg is an open table format that delivers fast query..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "AWS Marketplace now enables partners to list once and sell through multiple subsidiary accounts",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-marketplace-subsidiary-account-authorization",
+  "p": "identity",
+  "s": "marketplace",
+  "x": "Today, AWS announces that AWS partners who operate multiple legal entities can publish a product listing once in their primary account and enable their local subsidiaries to sell it through direct..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon RDS for Oracle and SQL Server now support storage autoscaling on additional storage volumes",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-rds-oracle-sqlserver-autoscaling-additional-storage-volumes",
+  "p": "data",
+  "s": "rds",
+  "x": "Amazon RDS for SQL Server and Amazon RDS for Oracle now support RDS storage autoscaling on additional storage volumes. RDS storage autoscaling automatically scales storage capacity in response to..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon Aurora now supports post-quantum TLS key exchange",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aurora-postgresql-post-quantum-tls-key-exchange/",
+  "p": "data",
+  "s": "aurora",
+  "x": "Starting today, Amazon Aurora PostgreSQL-Compatible Edition&nbsp;introduces support for post-quantum TLS (PQ-TLS) key exchange, providing you with post-quantum cryptography options for encrypting..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon MSK Connect now supports updating connector plugins and worker configurations",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-msk-connect-update-plugin-worker-configurations",
+  "p": "posture",
+  "s": "msk",
+  "x": "Amazon MSK Connect (Amazon Managed Streaming for Apache Kafka Connect) now lets you update the custom plugin and worker configuration of an existing connector. This is useful when you need to update..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "AWS Step Functions workflows now available as AI agent tools",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/step-functions-workflows-ai-agent-tools/",
+  "p": "ai",
+  "s": "step",
+  "x": "You can now use your AWS Step Functions workflows as tools for AI agents through Amazon Bedrock AgentCore Gateway. Your agent decides when to run a workflow and what input to pass, and Step Functions..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon DynamoDB Accelerator (DAX) is now available in additional Regions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/dax-additional-regions/",
+  "p": "data",
+  "s": "dynamodb",
+  "x": "Amazon DynamoDB Accelerator (DAX) is now available in two additional AWS Regions: Canada (Central) and Africa (Cape Town). DAX is a fully managed, highly available, in-memory cache for Amazon..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon Managed Grafana now supports in-place upgrade to Grafana version 13.2",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/managed-grafana-upgrade-version-13-2/",
+  "p": "data",
+  "s": "managed",
+  "x": "Amazon Managed Grafana now supports in-place upgrade from Grafana version 12.4 to 13.2. Upgrading to version 13.2 brings features launched as part of open-source Grafana versions 13.0 to 13.2. These..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "AWS DataSync Enhanced mode now supports Amazon FSx for Windows File Server, FSx for NetApp ONTAP, and Red Hat OpenShift Virtualization",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/datasync-enhanced-fsx-openshift/",
+  "p": "posture",
+  "s": "datasync",
+  "x": "AWS DataSync Enhanced mode now supports Amazon FSx for Windows File Server and Amazon FSx for NetApp ONTAP as source or destination locations. You can now run Windows to Windows transfers, such as..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "ACM now supports ACME for public certificates in AWS GovCloud (US)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/acm-acme-support-govcloud-us/",
+  "p": "data",
+  "s": "govcloud",
+  "x": "AWS Certificate Manager (ACM) ACME protocol support is now available in AWS GovCloud (US-East) and AWS GovCloud (US-West), providing a fully managed ACME server endpoint that issues public TLS..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon SageMaker AI now supports SOCI-indexed images to start training jobs in seconds",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/sagemaker-ai-soci-images-training/",
+  "p": "ai",
+  "s": "sagemaker",
+  "x": "Today, Amazon SageMaker AI announces support for Seekable OCI (SOCI)-indexed container images for training and processing jobs, so your jobs start running your code sooner. SOCI-indexed images start..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon Redshift announces hands-off automated cross-region backups",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/redshift-automated-cross-region-backups/",
+  "p": "data",
+  "s": "redshift",
+  "x": "Amazon Redshift announces automated cross-region snapshot copy for Amazon Redshift. You can now have your Amazon Redshift provisioned cluster or serverless workgroup automatically backed up to the..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "AWS Backup now supports cross-account management and cross-account backup in the AWS European Sovereign Cloud",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-backup-cross-account-esc/",
+  "p": "data",
+  "s": "backup",
+  "x": "AWS Backup now supports cross-account management, cross-account backup, and delegated administrators in the AWS European Sovereign Cloud (Germany) Region. These capabilities help you centrally..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon SageMaker Unified Studio now supports custom designations",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/sagemaker-custom-designations/",
+  "p": "ai",
+  "s": "sagemaker",
+  "x": "Amazon SageMaker Unified Studio now supports custom designations, named permission sets that control what actions individual project members can perform. Previously, project members could only be..."
+ },
+ {
+  "d": "2026-10-29",
+  "t": "Amazon Connect Customer Outbound Campaigns now provides journey analytics",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-connect-journey-analytics/",
+  "p": "posture",
+  "s": "connect",
+  "x": "Amazon Connect Customer Outbound Campaigns now provides flow designer analytics for journeys, so you can see directly on a journey flow how many customers reached each step and which branch they..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Amazon RDS for Oracle now supports September 2026 Monthly Recommended Patch",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-rds-oracle-september-mrp",
+  "p": "data",
+  "s": "rds",
+  "x": "Amazon Relational Database Service (Amazon RDS) for Oracle now supports the September 2026 Monthly Recommended Patch (MRP) for Oracle Database version 19c and 26ai. An MRP is a minor engine version..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Amazon Bedrock AgentCore CLI version 1.0 is now available",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-bedrock-agentcore-cli-version-1-0-available/",
+  "p": "ai",
+  "s": "bedrock",
+  "x": "AWS announces the general availability of Amazon Bedrock AgentCore CLI version 1.0 (@aws/agentcore 1.0.0), rebuilt with faster startup, a consistent command structure, and support for more AgentCore..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Public endpoints for Amazon ElastiCache Serverless now in AWS GovCloud (US)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-elasticache-serverless-public-endpoints-govcloud/",
+  "p": "identity",
+  "s": "elasticache",
+  "x": "Amazon ElastiCache Serverless for Valkey now supports public endpoints in the AWS GovCloud (US) Regions. A public endpoint lets you connect to your cache from a serverless function or any application..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "AWS Lambda supports Seekable OCI (SOCI) lazy loading for Lambda Managed Instances",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-lambda-seekable-oci-soci/",
+  "p": "ai",
+  "s": "lambda",
+  "x": "AWS Lambda now supports Seekable OCI (SOCI)&nbsp;for lazy loading Event Functions packaged as Open Container Initiative (OCI) images running on Lambda Managed Instances. With SOCI support, Lambda..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Introducing time series collections for the next generation of Amazon OpenSearch Serverless",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/time-series-collection-next-generation-opensearch-serverless/",
+  "p": "data",
+  "s": "opensearch",
+  "x": "Today, we're announcing support for time series collections on the next generation of Amazon OpenSearch Serverless. With time series collections, you can ingest, store, and analyze logs, metrics,..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Quick now supports smart approvals for agentic actions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/quick-smart-approvals-agentic-actions/",
+  "p": "ai",
+  "s": "aws",
+  "x": "Amazon Quick now supports smart approvals, a review layer that reduces unnecessary approval prompts while preserving human oversight of the actions that matter most. As agents take more actions on a..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Amazon EKS Dashboard now provides fleet-wide visibility into certificate authority (CA) rotation",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-eks-dashboard-fleet-wide-visibility-certificate-authority-ca-rotation/",
+  "p": "posture",
+  "s": "eks",
+  "x": "Today, Amazon Elastic Kubernetes Service (Amazon EKS) announces certificate authority (CA) rotation visibility in the Amazon EKS Dashboard, giving you a consolidated view of CA rotation across your..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Amazon ECS Managed Instances adds cross-instance and Spot consolidation",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/ecs-managed-instances-consolidation/",
+  "p": "posture",
+  "s": "ecs",
+  "x": "Today, Amazon Elastic Container Service (Amazon ECS) Managed Instances introduces two infrastructure optimization updates: cross-instance and Spot consolidation. Cross-instance consolidation..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "AWS Lambda durable functions now exports live telemetry for execution insights",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/lambda-durable-telemetry/",
+  "p": "ai",
+  "s": "lambda",
+  "x": "AWS Lambda announces the Durable Execution Telemetry Exporter plugin for Lambda durable functions. This new observability plugin captures the step-by-step history of your durable executions and sends..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Amazon EKS Auto Mode now supports Kubernetes Gateway API",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/amazon-eks-auto-mode-kubernetes-gateway-api/",
+  "p": "posture",
+  "s": "eks",
+  "x": "Amazon EKS Auto Mode now supports the Kubernetes Gateway API, giving customers a standard, portable way to define how traffic reaches their applications. Customers can configure application load..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "AWS Backup adds restore testing support for Amazon Redshift",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-backup-adds-redshift-restore-testing/",
+  "p": "data",
+  "s": "backup",
+  "x": "AWS Backup restore testing now supports Amazon Redshift. Restore testing helps you automate and periodically run restore tests of your backups, so you can confirm that your Amazon Redshift backups..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "Announcing the AWS Marketplace and Amazon Business unified storefront",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/marketplace-business-storefront/",
+  "p": "ai",
+  "s": "marketplace",
+  "x": "Today, AWS Marketplace and Amazon Business announced the unified storefront. Organizations can now give their teams one curated catalog that puts software, data, and AI tools from AWS Marketplace..."
+ },
+ {
+  "d": "2026-10-28",
+  "t": "AWS Agent Registry is now available in four additional AWS Regions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/10/aws-agent-registry-four-regions/",
+  "p": "ai",
+  "s": "agent",
+  "x": "AWS Agent Registry, available through Amazon Bedrock AgentCore, is now available in four additional AWS Regions: Europe (London) eu-west-2, Europe (Frankfurt) eu-central-1, US East (Ohio) us-east-2,..."
  }
 ]

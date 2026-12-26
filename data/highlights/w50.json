@@ -1,0 +1,67 @@
+{
+ "w": 50,
+ "lang": "pt",
+ "headline": "Semana de controles de identidade: o STS ganha controles adicionais para federação OIDC, o AWS Organizations exige código de uso único para aceitar convites e o analisador de acesso não utilizado sem custo passa a 120 dias.",
+ "items": [
+  {
+   "d": "2026-12-08",
+   "t": "AWS Security Token Service (AWS STS) now supports additional controls for OpenID Connect (OIDC) federation via the AssumeRoleWithWebIdentity API",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/sts-oidc-federation-controls/",
+   "p": "identity",
+   "s": "AWS STS",
+   "priority": "high",
+   "why": "Provedores de identidade passam a controlar quais roles IAM os principais OIDC assumem, além do nome e da duração máxima da sessão.",
+   "action": "Revise as trust policies de roles federadas por OIDC, como as de pipelines de CI/CD."
+  },
+  {
+   "d": "2026-12-08",
+   "t": "AWS Organizations introduces one-time passcode verification for accepting account invitations",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-orgs-one-time-passcode-verification/",
+   "p": "identity",
+   "s": "AWS Organizations",
+   "priority": "high",
+   "why": "Uma conta só entra na organização depois que alguém com acesso ao e-mail principal aprova com código de uso único, dificultando transferências não autorizadas.",
+   "action": "Confira quem tem acesso aos e-mails principais das contas e se essas caixas são monitoradas."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "AWS IAM extends the no-cost unused access analyzer to all accounts that disable role manager",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/iam-extends-no-cost-analyzer/",
+   "p": "identity",
+   "s": "AWS IAM",
+   "priority": "medium",
+   "why": "Contas que desativam o role manager ganham o analisador de acesso não utilizado sem custo por 120 dias, antes 90, uma vez por conta.",
+   "action": "Use a janela gratuita para limpar permissões não usadas nas contas de produção."
+  },
+  {
+   "d": "2026-12-07",
+   "t": "Using ML-KEM keys in AWS KMS to replace RSA encryption",
+   "u": "https://aws.amazon.com/blogs/security/using-ml-kem-keys-in-aws-kms-to-replace-rsa-encryption/",
+   "p": "data",
+   "s": "AWS KMS",
+   "priority": "medium",
+   "why": "O post mostra como proteger segredos cifrados com chaves RSA do KMS usando uma alternativa resistente a computação quântica.",
+   "action": "Levante onde o KMS usa chaves RSA para cifrar dados de longa duração."
+  },
+  {
+   "d": "2026-12-11",
+   "t": "AWS Network Load Balancer now supports QUIC Connection ID Encryption",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/nlb-supports-quic-cid-encryption/",
+   "p": "network",
+   "s": "Network Load Balancer",
+   "priority": "medium",
+   "why": "O NLB cifra a informação de roteamento nos Connection IDs do QUIC, impedindo que observadores externos rastreiem conexões ou mapeiem backends.",
+   "action": "Ative em listeners QUIC expostos à internet."
+  },
+  {
+   "d": "2026-12-10",
+   "t": "Introducing Security Architect Agent for AWS: An MCP server for AWS SRA alignment",
+   "u": "https://aws.amazon.com/blogs/security/introducing-security-architect-agent-for-aws-an-mcp-server-for-aws-sra-alignment/",
+   "p": "ai",
+   "s": "Security Architect Agent",
+   "priority": "medium",
+   "why": "Servidor MCP para alinhar ambientes à AWS Security Reference Architecture.",
+   "action": "Rode contra uma landing zone de homologação e compare com a última revisão de arquitetura."
+  }
+ ]
+}

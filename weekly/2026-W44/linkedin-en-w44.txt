@@ -3,7 +3,9 @@
 Four launches this week prepare you for post-quantum encryption: KMS, Aurora, MSK and CloudFront. In financial services reviews, two questions keep coming back:
 1. Which data we encrypt today must still be secret ten years from now?
 2. When someone changes access, how fast do we know?
-
+Rede 5 GHz (a que está ligada agora)
+- Nome: NO_PUBLIC_ACCESS
+- Senha: MrRobot@@19~ro$9~ro$19sk$Elliot
 I counted 17 AWS security launches this week. Eight answer these questions directly:
 
 𝗤𝘂𝗲𝘀𝘁𝗶𝗼𝗻 𝟭: 𝗴𝗲𝘁 𝗮𝗵𝗲𝗮𝗱 𝗼𝗳 𝗵𝗮𝗿𝘃𝗲𝘀𝘁 𝗻𝗼𝘄, 𝗱𝗲𝗰𝗿𝘆𝗽𝘁 𝗹𝗮𝘁𝗲𝗿

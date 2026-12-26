@@ -1,0 +1,170 @@
+[
+ {
+  "d": "2026-12-04",
+  "t": "Introducing AWS Credential Daemon",
+  "u": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+  "p": "identity",
+  "s": "credsd",
+  "x": "Open source daemon moves CLI credentials out of plaintext files and vends short-lived sessions; CLI integration in preview."
+ },
+ {
+  "d": "2026-12-03",
+  "t": "Accelerating the adoption of post-quantum cryptography",
+  "u": "https://aws.amazon.com/blogs/security/accelerating-the-adoption-of-post-quantum-cryptography/",
+  "p": "data",
+  "s": "pqc",
+  "x": "AWS post on accelerating post-quantum cryptography adoption."
+ },
+ {
+  "d": "2026-12-03",
+  "t": "CVE-2026-144226 - Incorrect default permissions on local data stores in Kiro Crew",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-209-aws/",
+  "p": "threat",
+  "s": "kiro",
+  "x": "Before 0.9.0, local data stores were readable by any user on macOS and Linux."
+ },
+ {
+  "d": "2026-12-02",
+  "t": "CVE-2026-141517 - Improper resolution of path equivalence in the containment of Strands Box on macOS",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-207-aws/",
+  "p": "ai",
+  "s": "strands",
+  "x": "A filesystem grant could reach Box private state through an alternate path on macOS."
+ },
+ {
+  "d": "2026-12-02",
+  "t": "CVE-2026-142134 - Uncontrolled search path element in the workflow linting tools in AWS HealthOmics MCP Server",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-208-aws/",
+  "p": "ai",
+  "s": "healthomics",
+  "x": "The linter could load a Python file from the workflow bundle instead of the linter."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+  "p": "identity",
+  "s": "iam",
+  "x": "Each agent or workload gets its own SPIFFE-compliant identity on top of IAM roles, usable in IAM policies and audited in CloudTrail."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Amazon EKS announces support for agent and workload identity (Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+  "p": "identity",
+  "s": "eks",
+  "x": "EKS Pod Identity gives each agent or workload its own verifiable identity, with short-lived JWT and X.509 credentials."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Service-affiliated operating mode is now generally available for AWS Private CA",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/private-ca-service-affiliated-mode/",
+  "p": "data",
+  "s": "private-ca",
+  "x": "A private CA that only one AWS service can request certificates from, starting with IAM for agents."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "AWS Agent Registry now includes fleet view for centralized agent governance",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+  "p": "ai",
+  "s": "agent-registry",
+  "x": "One view of agents across the organization with risk signals, one-click quarantine and discovery policies."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Amazon Bedrock AgentCore now brings third-party guardrails to AgentCore policy",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/agentcore-policy-3-p-guardrails/",
+  "p": "ai",
+  "s": "agentcore",
+  "x": "Partner guardrail detections feed AgentCore policy allow or deny decisions enforced outside the agent's code."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Introducing AWS Continuum for agents (Gated Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-agents-gated-preview/",
+  "p": "ai",
+  "s": "continuum",
+  "x": "Finds AI agents across AWS, Azure and Google Cloud, including unregistered ones, and flags excess access."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
+  "p": "threat",
+  "s": "continuum",
+  "x": "Continuous pentest in CI/CD and STRIDE threat modeling from design documents or code are GA; formerly AWS Security Agent."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Introducing AWS Continuum for threats (Gated Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+  "p": "threat",
+  "s": "continuum",
+  "x": "Correlates GuardDuty, CloudTrail and Config signals, investigates, and responds within guardrails; actions start in learn mode."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Introducing AWS Continuum for software supply chain (Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+  "p": "threat",
+  "s": "continuum",
+  "x": "Checks open-source packages and MCP servers before install and blocks those identified as malicious."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Introducing AWS Continuum web app (Gated Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-web-app-gated-preview/",
+  "p": "threat",
+  "s": "continuum",
+  "x": "One agentic interface for findings from Continuum capabilities and Security Hub."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "AWS Continuum for code vulnerabilities now integrates with OpenAI Daybreak",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-integrates-openai-daybreak/",
+  "p": "threat",
+  "s": "continuum",
+  "x": "Validates and prioritizes Daybreak findings against network paths and access policies in the AWS environment."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+  "p": "posture",
+  "s": "assurance",
+  "x": "Continuous evidence collection mapped to 15+ frameworks, including SOC 2, PCI DSS, NIST 800-53 and FedRAMP."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "Issue with Language Servers for AWS - MCP consent, command execution and workspace boundary issues",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-206-aws/",
+  "p": "ai",
+  "s": "language-servers",
+  "x": "Five CVEs covering MCP consent, command execution, the code review tool and workspace boundaries."
+ },
+ {
+  "d": "2026-12-01",
+  "t": "CVE-2026-139820 - Relative path traversal in AWS postgresql-logfdw",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-205-aws/",
+  "p": "data",
+  "s": "postgresql-logfdw",
+  "x": "Foreign table file name validation allowed relative path traversal."
+ },
+ {
+  "d": "2026-11-30",
+  "t": "AWS CloudFormation and CDK expand AWS-managed proactive controls for data protection and business continuity",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/",
+  "p": "data",
+  "s": "cloudformation",
+  "x": "88 AWS-managed proactive controls for data protection and business continuity; data-in-use checks warn by default and can be set to fail."
+ },
+ {
+  "d": "2026-11-30",
+  "t": "CVE-2026-137930 - Improper removal of sensitive information on redirect in Strands Agents Tools",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-204-aws/",
+  "p": "ai",
+  "s": "strands",
+  "x": "Before 0.8.8, http_request forwarded an API key on redirect."
+ }
+]

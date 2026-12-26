@@ -1,0 +1,87 @@
+{
+ "w": 49,
+ "lang": "pt",
+ "headline": "Semana do re:Invent: cada agente de IA ganha identidade própria no IAM e no EKS, o AWS Assurance chega com disponibilidade geral e o AWS Continuum passa a fazer pentest contínuo, resposta a ameaças e proteção da cadeia de software.",
+ "items": [
+  {
+   "d": "2026-12-01",
+   "t": "AWS Identity and Access Management (IAM) announces support for agent and workload identity (preview)",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-agent-workload-identity/",
+   "p": "identity",
+   "s": "AWS IAM",
+   "priority": "high",
+   "why": "Cada agente ou workload ganha identidade própria, compatível com SPIFFE, sobre as roles IAM existentes. A role define o que pode fazer e a identidade mostra qual agente fez cada chamada, em políticas IAM e no CloudTrail. Preview em todas as Regiões comerciais.",
+   "action": "Escolha um agente em conta de homologação e teste a identidade própria dele, conferindo o registro no CloudTrail."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Announcing AWS Assurance, an AI-powered compliance service for continuous monitoring and audit readiness",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/",
+   "p": "posture",
+   "s": "AWS Assurance",
+   "priority": "high",
+   "why": "Serviço com disponibilidade geral que coleta evidências continuamente e as mapeia para mais de 15 frameworks, como SOC 2, PCI DSS e NIST 800-53. Lançado em N. Virginia, Oregon, Sydney, Tóquio e Irlanda, com 60 dias de teste gratuito.",
+   "action": "Compare os controles cobertos com a matriz de auditoria atual e avalie um piloto numa Região de lançamento."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "AWS Continuum for penetration testing: continuous penetration testing and threat modeling now generally available",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/",
+   "p": "threat",
+   "s": "AWS Continuum",
+   "priority": "high",
+   "why": "O antigo AWS Security Agent passa a oferecer pentest contínuo no pipeline de CI/CD e modelagem de ameaças STRIDE a partir de documentos de design ou código, com disponibilidade geral em 15 Regiões.",
+   "action": "Rode a modelagem de ameaças no documento de design de um sistema novo antes da próxima revisão de arquitetura."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Amazon EKS announces support for agent and workload identity (Preview)",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/eks-supports-iam-for-agents-preview/",
+   "p": "identity",
+   "s": "Amazon EKS",
+   "priority": "medium",
+   "why": "O EKS Pod Identity dá a cada agente ou workload identidade verificável, com credenciais JWT e X.509 de curta duração renovadas automaticamente. Preview sem custo adicional nas Regiões comerciais, exceto Bahrein e Emirados.",
+   "action": "Habilite em um cluster de homologação e troque um segredo estático de integração por credencial de curta duração."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "AWS Agent Registry now includes fleet view for centralized agent governance",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-agent-registry-fleet-view-governance/",
+   "p": "ai",
+   "s": "AWS Agent Registry",
+   "priority": "medium",
+   "why": "Visão única dos agentes da organização, com sinais de risco, quarentena com um clique para agentes do AgentCore Runtime e políticas de descoberta. Inclui agentes do Amazon Quick, do EKS e do DevOps Agent.",
+   "action": "Levante quantos agentes a organização roda e quem é o dono de cada um."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Introducing AWS Continuum for threats (Gated Preview)",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/",
+   "p": "threat",
+   "s": "AWS Continuum",
+   "priority": "medium",
+   "why": "Correlaciona sinais do GuardDuty, do CloudTrail e do Config, investiga e recomenda ou executa respostas dentro de guardrails. Cada tipo de resposta começa em modo de aprendizado, com aprovação humana.",
+   "action": "Defina quais respostas automáticas o time aceitaria, como isolar instância ou colocar credencial em quarentena, antes de pedir acesso ao preview."
+  },
+  {
+   "d": "2026-12-01",
+   "t": "Introducing AWS Continuum for software supply chain (Preview)",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/",
+   "p": "threat",
+   "s": "AWS Continuum",
+   "priority": "medium",
+   "why": "Verifica pacotes open source e servidores MCP antes da instalação e bloqueia os identificados como maliciosos, em estações de desenvolvimento, pipelines e agentes de código. Preview em N. Virginia, Oregon e Frankfurt.",
+   "action": "Liste onde agentes de código instalam pacotes sem revisão no ambiente de desenvolvimento."
+  },
+  {
+   "d": "2026-12-04",
+   "t": "Introducing AWS Credential Daemon",
+   "u": "https://aws.amazon.com/blogs/security/introducing-aws-credential-daemon/",
+   "p": "identity",
+   "s": "AWS Credential Daemon",
+   "priority": "medium",
+   "why": "Daemon open source que tira credenciais de longa duração dos arquivos em texto puro da estação do desenvolvedor e entrega sessões curtas ao AWS CLI e a agentes locais. Integração com o CLI em preview no macOS e no Linux.",
+   "action": "Procure chaves estáticas em ~/.aws/credentials nas máquinas onde rodam agentes de código."
+  }
+ ]
+}

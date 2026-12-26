@@ -1,0 +1,14 @@
+Links (2/2)
+
+𝗣𝗼𝘀𝘁𝘂𝗿𝗲 𝗮𝗻𝗱 𝗰𝗿𝘆𝗽𝘁𝗼𝗴𝗿𝗮𝗽𝗵𝘆:
+- Security Hub core at no charge: https://aws.amazon.com/about-aws/whats-new/2026/12/security-hub-core-capabilities-no-cost/
+- Continuum post-quantum TLS checks: https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-pq-tls-checks/
+- SES post-quantum TLS: https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/
+
+𝗔𝗹𝘀𝗼:
+- RDS encryption changes: https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-rds-simplifies-encryption-changes-cross-account-snapshot-restores/
+- Identity Store disable users: https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-store-disable-enable-users/
+- WAF IP category labels: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-ip-category-labels/
+- SOC reports: https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/
+
+Full radar, every launch by week: https://g1c4bumm.github.io/aws-security-tracker/

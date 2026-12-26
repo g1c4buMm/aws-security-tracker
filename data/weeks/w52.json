@@ -1,0 +1,90 @@
+[
+ {
+  "d": "2026-12-22",
+  "t": "Amazon SES now supports hybrid post-quantum TLS key exchange",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/amazon-ses-supports-post-quantum-tls/",
+  "p": "data",
+  "s": "ses",
+  "x": "SES endpoints now support hybrid ML-KEM key exchange for TLS 1.3, protecting email and API traffic against harvest-now, decrypt-later attacks."
+ },
+ {
+  "d": "2026-12-22",
+  "t": "AWS Organizations now protects primary email with multi-party approval",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/",
+  "p": "identity",
+  "s": "organizations",
+  "x": "Multi-party approval now covers primary email changes on the management account, which previously the root user alone could make."
+ },
+ {
+  "d": "2026-12-22",
+  "t": "Inside the new architecture behind AWS Continuum for Penetration Testing",
+  "u": "https://aws.amazon.com/blogs/security/inside-the-new-architecture-behind-aws-continuum-for-penetration-testing/",
+  "p": "threat",
+  "s": "continuum",
+  "x": "Continuum for Penetration Testing signs in with provided roles, maps the application, and tests how those roles could cross security boundaries."
+ },
+ {
+  "d": "2026-12-22",
+  "t": "Fall 2026 SOC 1, 2, and 3 reports are now available with 188 services in scope",
+  "u": "https://aws.amazon.com/blogs/security/fall-2026-soc-1-2-and-3-reports-are-now-available-with-188-services-in-scope/",
+  "p": "posture",
+  "s": "compliance",
+  "x": "Fall 2026 SOC 1, 2, and 3 reports cover 188 services from October 1, 2025 to September 30, 2026."
+ },
+ {
+  "d": "2026-12-22",
+  "t": "CVE-2026-158040 - Code execution via loading of bundled precompiled classes in Amazon Deep Java Library",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-238-aws/",
+  "p": "ai",
+  "s": "deepjavalibrary",
+  "x": "Model loading in Deep Java Library 0.7.0 through 0.38.0 allows code execution via bundled precompiled classes."
+ },
+ {
+  "d": "2026-12-21",
+  "t": "Amazon VPC now supports custom rule limits for individual security groups",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/custom-rule-limits/",
+  "p": "network",
+  "s": "vpc",
+  "x": "Customers can configure the maximum number of inbound or outbound rules separately for each VPC security group."
+ },
+ {
+  "d": "2026-12-21",
+  "t": "AWS Network Security Manager is now available in AWS GovCloud (US) Regions",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/network-security-mgr-govcloud",
+  "p": "network",
+  "s": "networksecuritymanager",
+  "x": "Network Security Manager is generally available in GovCloud (US), automating AWS WAF protection for internet-facing assets such as Application Load Balancers."
+ },
+ {
+  "d": "2026-12-21",
+  "t": "Amazon WorkSpaces Applications adds AWS PrivateLink for Windows Desktop OS",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/12/workspaces-apps-privatelink-windows-byol/",
+  "p": "network",
+  "s": "workspacesapplications",
+  "x": "PrivateLink support for Windows Desktop BYOL workloads keeps application streaming traffic on the AWS network instead of the public internet."
+ },
+ {
+  "d": "2026-12-21",
+  "t": "AWS achieves 2026 C5 Type 2 attestation report with 186 services in scope",
+  "u": "https://aws.amazon.com/blogs/security/aws-achieves-2026-c5-type-2-attestation-report-with-186-services-in-scope/",
+  "p": "posture",
+  "s": "compliance",
+  "x": "AWS completed the 2026 C5 attestation cycle with 186 services and two additional AWS Regions in scope."
+ },
+ {
+  "d": "2026-12-21",
+  "t": "Introducing the new rule management experience in the AWS WAF console",
+  "u": "https://aws.amazon.com/blogs/security/introducing-the-new-rule-management-experience-in-the-aws-waf-console/",
+  "p": "network",
+  "s": "waf",
+  "x": "The AWS WAF console has a new rule management experience for the rules in protection packs (web ACLs) and their execution order."
+ },
+ {
+  "d": "2026-12-21",
+  "t": "CVE-2026-155803 - Template injection in the web application deployment tool of AWS Serverless MCP Server",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-237-aws/",
+  "p": "ai",
+  "s": "serverlessmcpserver",
+  "x": "Template injection issue in the web application deployment tool of the open-source AWS Serverless MCP Server."
+ }
+]

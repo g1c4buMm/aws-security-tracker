@@ -1,0 +1,77 @@
+{
+ "w": 48,
+ "lang": "pt",
+ "headline": "Semana de WAF e identidade propagada: o AWS WAF descobre e protege APIs e endpoints de LLM, MCP e A2A com disponibilidade geral, a propagação de identidade confiável chega à federação IAM e o IAM Credential Broker entra em preview.",
+ "items": [
+  {
+   "d": "2026-11-23",
+   "t": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/",
+   "p": "ai",
+   "s": "AWS WAF",
+   "priority": "high",
+   "why": "Com disponibilidade geral, o WAF descobre endpoints de LLM, MCP e A2A atrás de API Gateway, ALB e CloudFront em toda a organização e os protege com o Bedrock Guardrails.",
+   "action": "Rode a descoberta na organização e compare a lista com o inventário de aplicações de IA conhecido."
+  },
+  {
+   "d": "2026-11-23",
+   "t": "AWS WAF announces automated discovery and protection for API endpoints",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/api-security-with-waf/",
+   "p": "network",
+   "s": "AWS WAF",
+   "priority": "high",
+   "why": "Descoberta das APIs atrás de API Gateway, ALB e CloudFront em toda a organização, com proteção pelo AWS WAF.",
+   "action": "Use a descoberta para achar APIs sem web ACL associada."
+  },
+  {
+   "d": "2026-11-25",
+   "t": "AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+   "p": "identity",
+   "s": "AWS IAM",
+   "priority": "high",
+   "why": "A propagação de identidade confiável leva a identidade humana ou de workload para condições de políticas IAM e para o CloudTrail, agora em mais caminhos de acesso, como federação IAM e Roles Anywhere.",
+   "action": "Escolha um fluxo de dados acessado por role compartilhada e avalie se a identidade individual passa a aparecer na auditoria."
+  },
+  {
+   "d": "2026-11-29",
+   "t": "AWS announces the public preview of AWS IAM Credential Broker",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+   "p": "identity",
+   "s": "AWS IAM",
+   "priority": "medium",
+   "why": "Preview que permite a aplicações e agentes acessar Snowflake, Databricks, Salesforce, Azure e GCP sem reconstruir o tratamento de OAuth e credenciais.",
+   "action": "Liste os segredos estáticos que agentes usam para serviços externos e avalie o broker em um deles."
+  },
+  {
+   "d": "2026-11-23",
+   "t": "AWS Sign-In introduces configurable Sign-in duration of up to 90 days",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/configurable-aws-sign-in-duration/",
+   "p": "identity",
+   "s": "AWS Sign-In",
+   "priority": "medium",
+   "why": "Administradores definem a duração da sessão OAuth por usuário ou role IAM, até 90 dias, para desenvolvedores e agentes de IA.",
+   "action": "Defina a duração máxima aceitável por perfil antes que os times adotem o limite de 90 dias."
+  },
+  {
+   "d": "2026-11-29",
+   "t": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+   "p": "ai",
+   "s": "Amazon Bedrock Guardrails",
+   "priority": "medium",
+   "why": "Em preview fechado, avalia cada requisição com o prompt de sistema e o histórico da sessão, para assistentes de múltiplos turnos e agentes.",
+   "action": "Identifique os assistentes em que ataques distribuídos em vários turnos são risco real."
+  },
+  {
+   "d": "2026-11-23",
+   "t": "Amazon Inspector expands runtime reachability analysis for ECR and EC2 findings",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/inspector-runtime-reachability/",
+   "p": "posture",
+   "s": "Amazon Inspector",
+   "priority": "medium",
+   "why": "A análise de alcançabilidade em tempo de execução separa vulnerabilidades em pacotes que a aplicação realmente usa.",
+   "action": "Revise a fila de correção priorizando os achados alcançáveis."
+  }
+ ]
+}

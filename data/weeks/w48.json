@@ -1,0 +1,250 @@
+[
+ {
+  "d": "2026-11-29",
+  "t": "AWS Certificate Manager announces Essentials and Pro plans",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-certificate-manager-essentials-pro-plans/",
+  "p": "posture",
+  "s": "acm",
+  "x": "ACM Essentials and Pro plans give central teams one view of certificates across organization accounts and Regions."
+ },
+ {
+  "d": "2026-11-29",
+  "t": "AWS simplifies trusted identity propagation (TIP) and extends it to IAM federation across analytics and storage",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-simplifies-tip-iam-analytics-and-storage/",
+  "p": "identity",
+  "s": "lakeformation",
+  "x": "SageMaker, Lake Formation, Glue, EMR, Redshift and S3 Access Grants now support TIP for IAM federation."
+ },
+ {
+  "d": "2026-11-29",
+  "t": "Amazon Bedrock Guardrails announces stateful guardrails in gated preview",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/bedrock-guardrails-stateful-guardrails-preview/",
+  "p": "ai",
+  "s": "bedrockguardrails",
+  "x": "Gated preview evaluates each request with system prompt and session history, for multi-turn assistants and AI agents."
+ },
+ {
+  "d": "2026-11-29",
+  "t": "Amazon Virtual Private Cloud (Amazon VPC) SSE connect helps secure network access",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-vpc-sse-connect-ga/",
+  "p": "network",
+  "s": "vpc",
+  "x": "VPC SSE connect simplifies secure application access, starting with networks built on Transit Gateway and Cloud WAN."
+ },
+ {
+  "d": "2026-11-29",
+  "t": "Amazon EMR introduces system tables for observability, auditing, and usage analytics",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-emr-system-tables/",
+  "p": "posture",
+  "s": "emr",
+  "x": "EMR system tables capture Spark job and interactive session usage data for observability, analysis and audit."
+ },
+ {
+  "d": "2026-11-29",
+  "t": "Amazon WorkSpaces now lets people and AI agents collaborate side by side, securely, from first login (Preview)",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/amazon-workspaces-agentic-preview/",
+  "p": "ai",
+  "s": "workspaces",
+  "x": "Preview gives each WorkSpace an AI agent configured for the user's role and governed by organizational policies."
+ },
+ {
+  "d": "2026-11-29",
+  "t": "AWS announces the public preview of AWS IAM Credential Broker",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam-credential-broker-preview/",
+  "p": "identity",
+  "s": "iam",
+  "x": "Preview lets applications and agents reach Snowflake, Databricks, Salesforce, Azure and GCP without rebuilding OAuth and credential handling."
+ },
+ {
+  "d": "2026-11-25",
+  "t": "Introducing context-aware rules for AWS Network Firewall",
+  "u": "https://aws.amazon.com/blogs/security/introducing-context-aware-rules-for-aws-network-firewall/",
+  "p": "network",
+  "s": "networkfirewall",
+  "x": "Rules can match traffic by VPC, subnet, security group or transit gateway attachment instead of IP address."
+ },
+ {
+  "d": "2026-11-25",
+  "t": "Introducing AWS Network Firewall Next Generation policy",
+  "u": "https://aws.amazon.com/blogs/security/introducing-aws-network-firewall-next-generation-policy/",
+  "p": "network",
+  "s": "networkfirewall",
+  "x": "New policy allows only the traffic each application needs while checking allowed connections for known threats."
+ },
+ {
+  "d": "2026-11-25",
+  "t": "AWS IAM extends trusted identity propagation to IAM federation and IAM Roles Anywhere, and simplifies it in IAM Identity Center",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-iam/",
+  "p": "identity",
+  "s": "iam",
+  "x": "TIP carries human or workload identity for IAM policy conditions and CloudTrail attribution, now across more IAM access paths."
+ },
+ {
+  "d": "2026-11-25",
+  "t": "Secure agentic access to AWS with Enterprise-Managed Authorization",
+  "u": "https://aws.amazon.com/blogs/security/secure-agentic-access-to-aws-with-enterprise-managed-authorization/",
+  "p": "identity",
+  "s": "signin",
+  "x": "AWS Sign-In adds Enterprise-Managed Authorization so enterprise identity providers authorize AI agents to access AWS MCP Server."
+ },
+ {
+  "d": "2026-11-25",
+  "t": "CVE-2026-136267 - Improper neutralization of special elements used in an OS command in Kiro Web",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-202-aws/",
+  "p": "ai",
+  "s": "kiro",
+  "x": "OS command neutralization issue in Kiro Web involves tool-call markup inside content an agent handles."
+ },
+ {
+  "d": "2026-11-25",
+  "t": "CVE-2026-134070 - Improper input sanitization in the AWS Config remediation runbook AWSConfigRemediation-EnableSystemsManagerSessionManagerAuditLogsToS3",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-203-aws/",
+  "p": "posture",
+  "s": "config",
+  "x": "Input sanitization issue affects an AWS-managed remediation runbook that enables Session Manager audit logs to S3."
+ },
+ {
+  "d": "2026-11-24",
+  "t": "Know the identity behind the role: Authorize and audit with trusted identity propagation",
+  "u": "https://aws.amazon.com/blogs/security/know-the-identity-behind-the-role-authorize-and-audit-with-trusted-identity-propagation/",
+  "p": "identity",
+  "s": "iam",
+  "x": "Trusted identity propagation grants access and audits activity based on the user or workload behind an IAM role."
+ },
+ {
+  "d": "2026-11-24",
+  "t": "Delegate user access to AI agents with Amazon Cognito token exchange",
+  "u": "https://aws.amazon.com/blogs/security/delegate-user-access-to-ai-agents-with-amazon-cognito-token-exchange/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "Post explains delegating user access to AI agents with Amazon Cognito token exchange on OAuth 2.0."
+ },
+ {
+  "d": "2026-11-24",
+  "t": "AWS Network Firewall introduces automated internet firewall mode (Preview)",
+  "u": "https://aws.amazon.com/blogs/security/aws-network-firewall-introduces-automated-internet-firewall-mode-preview/",
+  "p": "network",
+  "s": "networkfirewall",
+  "x": "Preview applies central rules at each VPC's internet gateway and provides built-in NAT for outbound-only connections."
+ },
+ {
+  "d": "2026-11-24",
+  "t": "CVE-2026-134068 - Stack-based buffer overflow in replication origin name parsing in AWS pgactive",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-198-aws/",
+  "p": "data",
+  "s": "pgactive",
+  "x": "Buffer overflow in pgactive replication origin name parsing involves authenticated database users with specific privileges."
+ },
+ {
+  "d": "2026-11-24",
+  "t": "CVE-2026-134066 - Query injection via schema-derived identifiers in Graph Explorer",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-199-aws/",
+  "p": "data",
+  "s": "graphexplorer",
+  "x": "Query injection issue affects query construction in self-hosted Graph Explorer versions before 3.2.1."
+ },
+ {
+  "d": "2026-11-24",
+  "t": "CVE-2026-135614 - Sensitive data redaction bypass in the troubleshooting tool in Amazon ECS MCP Server",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-200-aws/",
+  "p": "ai",
+  "s": "ecsmcpserver",
+  "x": "Sensitive data redaction bypass affects the troubleshooting tool of the open-source Amazon ECS MCP Server."
+ },
+ {
+  "d": "2026-11-24",
+  "t": "CVE-2026-135414 - Server-side request forgery in snapshot repository registration in Amazon OpenSearch Service",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-201-aws/",
+  "p": "data",
+  "s": "opensearch",
+  "x": "SSRF issue in snapshot repository registration involves users with snapshot management permissions on a domain."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "Introducing API and AI security on AWS, from discovery to protection",
+  "u": "https://aws.amazon.com/blogs/security/introducing-api-and-ai-security-on-aws-from-discovery-to-protection/",
+  "p": "ai",
+  "s": "waf",
+  "x": "Post covers securing APIs, LLM inference endpoints, MCP servers and A2A from discovery to protection."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "Protect identity data with point-in-time recovery in Amazon Cognito",
+  "u": "https://aws.amazon.com/blogs/security/protect-identity-data-with-point-in-time-recovery-in-amazon-cognito/",
+  "p": "identity",
+  "s": "cognito",
+  "x": "Point-in-time recovery in Amazon Cognito protects the identities and attributes applications use to authenticate and authorize requests."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "AWS Sign-In introduces configurable Sign-in duration of up to 90 days",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/configurable-aws-sign-in-duration/",
+  "p": "identity",
+  "s": "signin",
+  "x": "Administrators can configure OAuth sign-in session duration per IAM user and role, up to 90 days for developers and AI agents."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "AWS WAF introduces simplified pricing",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-waf-introduces-simplified-pricing/",
+  "p": "network",
+  "s": "waf",
+  "x": "AWS WAF billing now follows what you protect, replacing separate web ACL, rule, rule group and capacity tier charges."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "AWS WAF announces automated discovery and protection for LLM, MCP, and A2A endpoints using Amazon Bedrock Guardrails",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/waf-ai-endpoint-discovery-protection/",
+  "p": "ai",
+  "s": "waf",
+  "x": "Generally available: discover LLM, MCP and A2A endpoints behind API Gateway, ALB and CloudFront across the organization and protect them."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "Amazon Inspector expands runtime reachability analysis for ECR and EC2 findings",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/inspector-runtime-reachability/",
+  "p": "posture",
+  "s": "inspector",
+  "x": "Inspector adds runtime reachability analysis to ECR and EC2 findings, separating packages applications actually use."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "AWS Quick adds identity-aware access via 3LO for Snowflake and Databricks structured data sources",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-quick-snowflake-databricks-3lo-end-user-permissions/",
+  "p": "identity",
+  "s": "quick",
+  "x": "Quick queries now run under each end user's Snowflake or Databricks identity through three-legged OAuth."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "AWS DevOps Agent adds Access Profiles and AWS Organizations",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/devops-agent-access-profiles-orgs/",
+  "p": "identity",
+  "s": "devopsagent",
+  "x": "Access Profiles link IAM Identity Center users in Agent Spaces to specific permission sets."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "AWS WAF announces automated discovery and protection for API endpoints",
+  "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/api-security-with-waf/",
+  "p": "network",
+  "s": "waf",
+  "x": "Generally available: discover APIs behind API Gateway, ALB and CloudFront across the organization and protect them with AWS WAF."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "CVE-2026-134056 - Out-of-bounds write in padded block cipher decryption in AWS-LC",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-196-aws/",
+  "p": "data",
+  "s": "aws-lc",
+  "x": "Out-of-bounds write affects applications decrypting CBC or ECB ciphertext with PKCS7 padding over multiple update calls."
+ },
+ {
+  "d": "2026-11-23",
+  "t": "CVE-2026-134069 - Use of a default cryptographic key in the instance registration of Amazon SSM Agent on AWS Windows Server AMIs",
+  "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-197-aws/",
+  "p": "threat",
+  "s": "ssmagent",
+  "x": "Default cryptographic key issue affects SSM Agent registration on AWS Windows Server AMIs released before 2026-09-09."
+ }
+]

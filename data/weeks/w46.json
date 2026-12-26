@@ -32,6 +32,14 @@
   "x": "AWS Secrets Manager now supports cross-account replication, enabling you to maintain a synchronized copy of a primary secret in a secondary AWS account for cross-account access, backup, and disaster..."
  },
  {
+  "d": "2026-11-13",
+  "t": "Amazon Threat Intelligence observes threat actors running cybercrime campaigns with Artex AI agents",
+  "u": "https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/",
+  "p": "threat",
+  "s": "threatintel",
+  "x": "From Oct. 3 to Nov. 5, 2026, Amazon MadPot captured requests from AI agents carrying operating memory from offensive campaigns run on ARTEX."
+ },
+ {
   "d": "2026-11-12",
   "t": "Amazon Cognito now supports OAuth 2.0 token exchange",
   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/cognito-token-exchange/",

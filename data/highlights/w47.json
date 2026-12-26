@@ -1,0 +1,77 @@
+{
+ "w": 47,
+ "lang": "pt",
+ "headline": "Semana pré-re:Invent de identidade e rede: o STS ganha GetScopedCredentials para reduzir permissões em tempo de execução, o IAM lança o Access Troubleshooter, o Security Hub passa a cobrir o Google Cloud e a Amazon Threat Intelligence mostra agentes do Cairn achando um zero-day sozinhos.",
+ "items": [
+  {
+   "d": "2026-11-19",
+   "t": "AWS STS announces GetScopedCredentials to scope down permissions at runtime",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/sts-getscopedcredentials/",
+   "p": "identity",
+   "s": "AWS STS",
+   "priority": "high",
+   "why": "Nova API que reduz as permissões de credenciais temporárias já emitidas. Útil para dar a um agente ou subagente só o recorte da sessão de que ele precisa.",
+   "action": "Mapeie os agentes que herdam a sessão inteira do usuário e teste a redução de escopo em um deles."
+  },
+  {
+   "d": "2026-11-17",
+   "t": "AWS IAM announces Access Troubleshooter to debug access denied errors",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-access-troubleshooter/",
+   "p": "identity",
+   "s": "AWS IAM",
+   "priority": "high",
+   "why": "O Access Troubleshooter mostra o contexto completo de autorização por trás de um erro de acesso negado, encurtando a investigação de políticas.",
+   "action": "Use o próximo chamado de acesso negado como caso de teste e compare o tempo de diagnóstico."
+  },
+  {
+   "d": "2026-11-17",
+   "t": "AWS Security Hub extends unified security management to Google Cloud Platform",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/security-hub-gcp/",
+   "p": "posture",
+   "s": "AWS Security Hub",
+   "priority": "high",
+   "why": "O Security Hub passa a monitorar recursos do Google Cloud quanto a postura e vulnerabilidades, na mesma visão dos achados da AWS.",
+   "action": "Se houver ambiente no Google Cloud, conecte um projeto de homologação e compare os achados com a ferramenta atual."
+  },
+  {
+   "d": "2026-11-16",
+   "t": "IAM Identity Center now supports VPC endpoints and network access controls",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/iam-identity-center-vpc-endpoints/",
+   "p": "identity",
+   "s": "IAM Identity Center",
+   "priority": "medium",
+   "why": "Endpoints de interface VPC e controles de acesso de rede mantêm o tráfego do Identity Center fora da internet pública.",
+   "action": "Avalie restringir o acesso ao portal a partir das redes corporativas."
+  },
+  {
+   "d": "2026-11-19",
+   "t": "AWS Site-to-Site VPN now supports post-quantum key exchanges",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/site-to-site-vpn-post-quantum/",
+   "p": "network",
+   "s": "AWS Site-to-Site VPN",
+   "priority": "medium",
+   "why": "Os túneis VPN passam a aceitar troca de chaves pós-quântica, protegendo o tráfego híbrido contra captura hoje e decifração futura.",
+   "action": "Inclua os túneis VPN no inventário de criptografia pós-quântica e confira o suporte do equipamento on-premises."
+  },
+  {
+   "d": "2026-11-16",
+   "t": "AWS Backup adds logically air-gapped vault support for Amazon RDS",
+   "u": "https://aws.amazon.com/about-aws/whats-new/2026/11/aws-backup-air-gapped-vault-rds/",
+   "p": "data",
+   "s": "AWS Backup",
+   "priority": "medium",
+   "why": "Cofres logicamente isolados passam a aceitar instâncias do Amazon RDS, como cópia isolada para recuperação.",
+   "action": "Identifique os bancos críticos sem cópia em cofre isolado e inclua um no plano de backup."
+  },
+  {
+   "d": "2026-11-20",
+   "t": "Chinese-nexus actor’s Cairn AI agents found a zero-day on their own",
+   "u": "https://aws.amazon.com/blogs/security/chinese-nexus-actors-cairn-ai-agents-found-a-zero-day-on-their-own/",
+   "p": "threat",
+   "s": "Amazon Threat Intelligence",
+   "priority": "high",
+   "why": "A Amazon Threat Intelligence observou agentes do Cairn, framework open source de pentest autônomo, operados por ator ligado à China. Os agentes acharam sozinhos um zero-day de path traversal e chegaram a um shell reverso como root, com mínima intervenção humana.",
+   "action": "Priorize detecções de alta confiança com resposta automatizada para serviços expostos à internet."
+  }
+ ]
+}

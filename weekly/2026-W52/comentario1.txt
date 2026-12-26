@@ -1,0 +1,11 @@
+Links (1/2)
+
+𝗪𝗵𝗼 𝗰𝗮𝗻 𝗿𝗲𝗮𝗰𝗵 𝘆𝗼𝘂𝗿 𝗮𝗰𝗰𝗼𝘂𝗻𝘁𝘀:
+- IAM CODA: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-iam-crossorgdelegationaccess/
+- Identity Center multiple IdPs: https://aws.amazon.com/about-aws/whats-new/2026/12/iam-identity-center-multiple-idps/
+- Organizations multi-party approval: https://aws.amazon.com/about-aws/whats-new/2026/12/multi-party-approval-primary-email/
+
+𝗔𝗴𝗲𝗻𝘁𝗶𝗰 𝗼𝗳𝗳𝗲𝗻𝘀𝗶𝘃𝗲 𝗳𝗿𝗮𝗺𝗲𝘄𝗼𝗿𝗸𝘀:
+- Network Firewall agentic frameworks: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-network-firewall-agentic-offensive-frameworks
+- WAF agentic frameworks detection: https://aws.amazon.com/about-aws/whats-new/2026/12/aws-waf-detects-agentic-frameworks/
+- ARTEX defense guide: https://aws.amazon.com/blogs/security/how-to-detect-and-defend-against-artex-ai-agent-activity-in-your-aws-environment/

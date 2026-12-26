@@ -1,0 +1,10 @@
+Links (2/2)
+Security operations
+- https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-continuous-pentest-ga/
+- https://aws.amazon.com/about-aws/whats-new/2026/12/aws-continuum-for-threats-gated-preview/
+- https://aws.amazon.com/about-aws/whats-new/2026/12/continuum-software-supply-chain-preview/
+Compliance and audit
+- https://aws.amazon.com/about-aws/whats-new/2026/11/cloudformation-cdk-proactive-controls/
+- https://aws.amazon.com/about-aws/whats-new/2026/12/aws-assurance-ga/
+Full re:Invent security recap: https://aws.amazon.com/blogs/aws/aws-is-making-a-higher-standard-of-security-possible/
+Tracker with every week: https://g1c4bumm.github.io/aws-security-tracker/
