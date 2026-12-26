@@ -225,7 +225,7 @@
  },
  {
   "d": "2026-11-19",
-  "t": "PHP Foundation Security Releases – November 19, 2026",
+  "t": "PHP Foundation Security Releases - November 19, 2026",
   "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-190-aws/",
   "p": "threat",
   "s": "php",
@@ -273,7 +273,7 @@
  },
  {
   "d": "2026-11-19",
-  "t": "CVE-2026-132825 and related issues – Ruby regular expression engine and string case conversion",
+  "t": "CVE-2026-132825 and related issues - Ruby regular expression engine and string case conversion",
   "u": "https://aws.amazon.com/security/security-bulletins/rss/2026-193-aws/",
   "p": "threat",
   "s": "ruby",
