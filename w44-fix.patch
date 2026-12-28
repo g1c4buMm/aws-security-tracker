@@ -1,0 +1,43 @@
+From 159a11f2ecb3e7d8963b20065c3e195f85af1f81 Mon Sep 17 00:00:00 2001
+From: Giovanni Ferraz <macgigi@192.168.15.30>
+Date: Mon, 2 Nov 2026 03:57:51 -0300
+Subject: [PATCH] Weekly W44: remove Call for papers mention from the LinkedIn
+ post
+
+Co-Authored-By: Claude Opus 5.5 <noreply@anthropic.com>
+Claude-Session: https://claude.ai/code/session_01NigC9m36RFqNV6yaioiso5
+---
+ weekly/2026-W44/linkedin-en-w44-comment-2.txt | 2 +-
+ weekly/2026-W44/linkedin-en-w44.txt           | 4 +---
+ 2 files changed, 2 insertions(+), 4 deletions(-)
+
+diff --git a/weekly/2026-W44/linkedin-en-w44-comment-2.txt b/weekly/2026-W44/linkedin-en-w44-comment-2.txt
+index 99dc0e5..fc34854 100644
+--- a/weekly/2026-W44/linkedin-en-w44-comment-2.txt
++++ b/weekly/2026-W44/linkedin-en-w44-comment-2.txt
+@@ -11,4 +11,4 @@ AI and network:
+ - AWS WAF automatic SDK: https://aws.amazon.com/about-aws/whats-new/2026/10/aws-waf-automatic-sdk-integration-amazon-cloudfront/
+ - Agent Registry Regions: https://aws.amazon.com/about-aws/whats-new/2026/10/aws-agent-registry-four-regions/
+ 
+-Weekly tracker and Call for papers tab: https://g1c4bumm.github.io/aws-security-tracker/
+\ No newline at end of file
++Weekly tracker: https://g1c4bumm.github.io/aws-security-tracker/
+\ No newline at end of file
+diff --git a/weekly/2026-W44/linkedin-en-w44.txt b/weekly/2026-W44/linkedin-en-w44.txt
+index 6ffe805..ce3ce08 100644
+--- a/weekly/2026-W44/linkedin-en-w44.txt
++++ b/weekly/2026-W44/linkedin-en-w44.txt
+@@ -23,9 +23,7 @@ I counted 17 AWS security launches this week. Eight answer these questions direc
+ 2. Add the TLS details header on one distribution and measure your PQC share before setting targets.
+ 3. Send Identity Store events to your SIEM and alert on privileged group changes.
+ 
+-Also this week: CloudFront can inject the AWS WAF JavaScript SDK for Bot Control (targeted), ATP and ACFP; SageMaker Unified Studio custom designations; AWS Backup restore testing for Redshift; ACM ACME in GovCloud; Agent Registry in four more Regions.
+-
+-New on the tracker: a Call for papers tab with security and cloud CFPs across Brazil, LATAM and global. Links in the comments.
++Also this week: CloudFront can inject the AWS WAF JavaScript SDK for Bot Control (targeted), ATP and ACFP; SageMaker Unified Studio custom designations; AWS Backup restore testing for Redshift; ACM ACME in GovCloud; Agent Registry in four more Regions. Links in the comments.
+ 
+ Which question is harder for your team today?
+ 
+-- 
+2.43.0
+
